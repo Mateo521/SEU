@@ -6,8 +6,6 @@
 
 $hoy = date('Ymd');
 
-$query_noticias  = new WP_Query(array('post_type' => 'post', 'posts_per_page' => 8));
-$query_formacion = new WP_Query(array('post_type' => array('capacitacion', 'diplomatura'), 'posts_per_page' => 8));
 
 $query_destacado = new WP_Query(array(
     'post_type'      => 'evento_agenda',
@@ -152,7 +150,7 @@ if ($query_destacado->have_posts()) {
                         class="h-full w-full object-cover transition-transform duration-500 group-">
                 <?php endif; ?>
                 <div class="absolute inset-0 flex items-end justify-end p-3 bg-black/25 transition group-hover:bg-black/40">
-                    <span class="flex size-12 items-center justify-center rounded border border-white/70 bg-black/40 text-white backdrop-blur-sm transition group-hover:scale-110">
+                    <span class="flex size-12 items-center justify-center rounded border border-white/70 bg-black/40 text-white backdrop-blur-sm transition ">
                         <span class="material-symbols-outlined text-[24px]">arrow_outward</span>
                     </span>
                 </div>

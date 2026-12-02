@@ -13,9 +13,6 @@ get_header();
         <header class="mb-16 border-b border-neutral-300 pb-10">
             <div class="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
                 <div class="max-w-3xl">
-                    <span class="block text-base font-medium uppercase  text-seu">
-                        Espacios institucionales
-                    </span>
                     <h1 class="mt-2 font-sans text-4xl font-light tracking-tight text-ink sm:text-5xl lg:text-6xl">
                         Centro Cultural UNSL
                     </h1>

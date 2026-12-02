@@ -16,7 +16,7 @@ get_header();
 
 
             <div class="mb-6 flex items-center justify-between">
-                <a href="<?php echo esc_url(home_url('/noticias')); ?>" class="group inline-flex items-center gap-2 text-xs font-medium uppercase tracking-[0.18em] text-neutral-500 transition hover:text-seu">
+                <a href="<?php echo esc_url(home_url('/noticias')); ?>" class="group inline-flex items-center gap-2 text-xs font-medium uppercase  text-neutral-500 transition hover:text-seu">
                     <span class="material-symbols-outlined text-[16px] transition-transform group-hover:-translate-x-0.5 [font-variation-settings:'wght'_300]">west</span>
                     <span>Volver a Noticias</span>
                 </a>

@@ -1,4 +1,5 @@
 <?php
+require_once get_template_directory() . '/inc/acf-fields.php';
 
 function seu_unsl_theme_setup()
 {
@@ -542,3 +543,59 @@ function cargar_iconos_material() {
     wp_enqueue_style('material-symbols', 'https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined', array(), null);
 }
 add_action('wp_enqueue_scripts', 'cargar_iconos_material');
+
+
+function seu_procesar_formulario_contacto() {
+    $url_retorno = wp_get_referer() ? remove_query_arg('contacto', wp_get_referer()) : home_url('/contacto');
+
+
+    if (!isset($_POST['seu_contacto_nonce']) || !wp_verify_nonce($_POST['seu_contacto_nonce'], 'seu_contacto_action')) {
+        wp_safe_redirect(add_query_arg('contacto', 'error_envio', $url_retorno));
+        exit;
+    }
+
+
+    if (!empty($_POST['sitio_web'])) {
+        wp_safe_redirect(add_query_arg('contacto', 'ok', $url_retorno));
+        exit;
+    }
+
+
+    $nombre      = isset($_POST['nombre']) ? sanitize_text_field(wp_unslash($_POST['nombre'])) : '';
+    $correo      = isset($_POST['correo']) ? sanitize_email(wp_unslash($_POST['correo'])) : '';
+    $telefono    = isset($_POST['telefono']) ? sanitize_text_field(wp_unslash($_POST['telefono'])) : '';
+    $tipo        = isset($_POST['tipo']) ? sanitize_text_field(wp_unslash($_POST['tipo'])) : 'Consulta general';
+    $descripcion = isset($_POST['descripcion']) ? sanitize_textarea_field(wp_unslash($_POST['descripcion'])) : '';
+
+    // 4. Validar obligatorios
+    if (empty($nombre) || !is_email($correo) || empty($telefono) || empty($descripcion)) {
+        wp_safe_redirect(add_query_arg('contacto', 'error_campos', $url_retorno));
+        exit;
+    }
+
+
+    $destinatario = get_option('admin_email'); 
+    $asunto       = sprintf('[SEU Web - %s] Consulta de %s', $tipo, $nombre);
+
+    $cuerpo  = "Nueva consulta recibida desde el sitio web de la SEU:\n\n";
+    $cuerpo .= "Nombre: {$nombre}\n";
+    $cuerpo .= "Correo: {$correo}\n";
+    $cuerpo .= "Teléfono: {$telefono}\n";
+    $cuerpo .= "Tipo de consulta: {$tipo}\n\n";
+    $cuerpo .= "Descripción:\n{$descripcion}\n";
+
+    $headers = array(
+        'Content-Type: text/plain; charset=UTF-8',
+        sprintf('Reply-To: %s <%s>', $nombre, $correo),
+    );
+
+
+    $enviado = wp_mail($destinatario, $asunto, $cuerpo, $headers);
+
+    $resultado = $enviado ? 'ok' : 'error_envio';
+    wp_safe_redirect(add_query_arg('contacto', $resultado, $url_retorno));
+    exit;
+}
+
+add_action('admin_post_nopriv_seu_enviar_contacto', 'seu_procesar_formulario_contacto');
+add_action('admin_post_seu_enviar_contacto', 'seu_procesar_formulario_contacto');

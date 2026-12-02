@@ -1,8 +1,11 @@
 <?php
 
 /**
- * Componente: Capacitaciones y Diplomaturas
+ * Componente: Capacitaciones y Diplomaturas (Estilo Editorial)
  */
+
+$es_home  = isset($args['context']) && $args['context'] === 'home';
+$bg_class = $es_home ? 'bg-paper' : 'bg-white';
 
 $args_capacitaciones = array(
     'post_type'      => 'capacitacion',
@@ -19,14 +22,13 @@ $args_diplomaturas = array(
 $query_diplomaturas = new WP_Query($args_diplomaturas);
 ?>
 
-<section class="border-t border-neutral-200 bg-white py-6 text-ink" style="font-family: 'Poppins', sans-serif;">
+<section class="border-t border-neutral-200 <?php echo esc_attr($bg_class); ?> py-6 text-ink">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
-
+        <!-- CAPACITACIONES -->
         <div id="capacitaciones">
             <div class="mb-10 flex flex-col justify-between gap-4 border-b border-neutral-300 pb-6 sm:flex-row sm:items-end">
                 <div>
-
                     <h2 class="mt-2 font-sans text-3xl font-light tracking-tight text-ink sm:text-4xl lg:text-5xl">
                         Capacitaciones
                     </h2>
@@ -45,7 +47,6 @@ $query_diplomaturas = new WP_Query($args_diplomaturas);
                         $sin_inscripciones = get_field('sin_inscripciones');
                     ?>
                         <article class="group relative flex flex-col bg-white transition-colors duration-300 hover:bg-neutral-50">
-
                             <div class="relative aspect-[2/3] w-full overflow-hidden border-b border-neutral-200 bg-neutral-100 p-3">
                                 <?php if (has_post_thumbnail()) : ?>
                                     <?php the_post_thumbnail('medium_large', array('class' => 'h-full w-full object-contain transition duration-500 ')); ?>
@@ -71,15 +72,15 @@ $query_diplomaturas = new WP_Query($args_diplomaturas);
                                 </h3>
 
                                 <?php if ($sede) : ?>
-                                    <p class="mt-3 flex items-center gap-1.5 text-base text-neutral-500">
+                                    <p class="mt-3 mb-4 flex items-center gap-1.5 text-xs text-neutral-500">
                                         <span class="material-symbols-outlined text-[15px] text-neutral-400 [font-variation-settings:'wght'_300]">location_on</span>
                                         <span><?php echo esc_html($sede); ?></span>
                                     </p>
                                 <?php endif; ?>
 
-                                <div class="mt-auto flex items-center justify-between border-t border-neutral-200 pt-4 text-base">
+                                <div class="mt-auto flex items-center justify-between border-t border-neutral-200 pt-4 text-sm">
                                     <?php if ($sin_inscripciones) : ?>
-                                        <span class="font-medium uppercase tracking-wider text-neutral-400">Inscripción cerrada</span>
+                                        <span class="text-xs font-medium uppercase tracking-wider text-neutral-400">Inscripción cerrada</span>
                                     <?php else : ?>
                                         <span class="font-medium text-ink transition-colors group-hover:text-seu">Inscribirse</span>
                                         <span class="material-symbols-outlined text-[16px] text-neutral-400 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-seu">north_east</span>
@@ -93,19 +94,21 @@ $query_diplomaturas = new WP_Query($args_diplomaturas);
                     ?>
                 </div>
             <?php else : ?>
-                <div class="border border-neutral-200 bg-neutral-50 p-8 text-sm text-neutral-500">
+                <div class="border border-neutral-200 bg-white p-8 text-sm text-neutral-500">
                     Próximamente nuevas capacitaciones.
                 </div>
             <?php endif; ?>
         </div>
 
-        <div id="diplomaturas" class="mt-24">
+        <!-- DIPLOMATURAS -->
+        <div id="diplomaturas" class="mt-20">
             <div class="mb-10 flex flex-col justify-between gap-4 border-b border-neutral-300 pb-6 sm:flex-row sm:items-end">
+                <div>
 
-                <h2 class="mt-2 font-sans text-3xl font-light tracking-tight text-ink sm:text-4xl lg:text-5xl">
-                    Diplomaturas
-                </h2>
-
+                    <h2 class="mt-2 font-sans text-3xl font-light tracking-tight text-ink sm:text-4xl lg:text-5xl">
+                        Diplomaturas
+                    </h2>
+                </div>
                 <a href="<?php echo esc_url(home_url('/diplomaturas')); ?>" class="group inline-flex items-center gap-1.5 border-b border-neutral-900 pb-0.5 text-sm font-medium text-ink transition hover:border-seu hover:text-seu">
                     <span>Ver todas</span>
                     <span class="material-symbols-outlined text-[16px] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">north_east</span>
@@ -120,10 +123,9 @@ $query_diplomaturas = new WP_Query($args_diplomaturas);
                         $categoria_nombre = ($terminos && !is_wp_error($terminos)) ? $terminos[0]->name : '';
                     ?>
                         <article class="group relative flex flex-col bg-white transition-colors duration-300 hover:bg-neutral-50">
-
                             <div class="relative aspect-[16/9] w-full overflow-hidden border-b border-neutral-200 bg-neutral-100">
                                 <?php if (has_post_thumbnail()) : ?>
-                                    <?php the_post_thumbnail('medium_large', array('class' => 'h-full w-full object-cover transition duration-500  ')); ?>
+                                    <?php the_post_thumbnail('medium_large', array('class' => 'h-full w-full object-cover transition duration-500 ')); ?>
                                 <?php else : ?>
                                     <div class="flex h-full w-full items-center justify-center text-neutral-300">
                                         <span class="material-symbols-outlined text-[40px] [font-variation-settings:'wght'_200]">workspace_premium</span>
@@ -149,7 +151,7 @@ $query_diplomaturas = new WP_Query($args_diplomaturas);
                                     <?php the_excerpt(); ?>
                                 </div>
 
-                                <div class="mt-auto flex items-center justify-between border-t border-neutral-200 pt-4 text-base">
+                                <div class="mt-auto flex items-center justify-between border-t border-neutral-200 pt-4 text-sm">
                                     <span class="font-medium text-ink transition-colors group-hover:text-seu">Ver diplomatura</span>
                                     <span class="material-symbols-outlined text-[16px] text-neutral-400 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-seu">north_east</span>
                                 </div>
@@ -161,7 +163,7 @@ $query_diplomaturas = new WP_Query($args_diplomaturas);
                     ?>
                 </div>
             <?php else : ?>
-                <div class="border border-neutral-200 bg-neutral-50 p-8 text-sm text-neutral-500">
+                <div class="border border-neutral-200 bg-white p-8 text-sm text-neutral-500">
                     Próximamente nuevas diplomaturas.
                 </div>
             <?php endif; ?>

@@ -5,28 +5,25 @@
  */
 ?>
 
-<section id="accesos-frecuentes" class="bg-paper py-20 sm:py-28 text-ink">
+<section id="accesos-frecuentes" class="border-t border-neutral-200 bg-white py-6 text-ink">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
-        <div class="mb-10 flex flex-col justify-between gap-4 border-b border-neutral-300 pb-6 sm:flex-row sm:items-end">
-            <div>
-                <span class="block text-base font-medium uppercase  text-seu">
-                    Gestión y comunidad
-                </span>
-                <h2 class="mt-2 font-sans text-3xl font-light tracking-tight text-ink sm:text-4xl lg:text-5xl">
-                    Accesos directos
-                </h2>
-            </div>
-            <p class="max-w-sm text-sm leading-relaxed text-neutral-500 sm:text-right">
-                Atajos principales a convocatorias, espacios culturales, programas de extensión y organismos vinculados.
-            </p>
+
+
+        <div class="mb-10 border-b border-neutral-300 pb-6">
+
+            <h2 class="mt-2 font-sans text-3xl font-light tracking-tight text-ink sm:text-4xl lg:text-5xl">
+                Accesos directos
+            </h2>
         </div>
+
+
 
         <div class="mb-12 grid grid-cols-2 gap-px border border-neutral-200 bg-neutral-200 sm:grid-cols-3 lg:grid-cols-6">
 
             <a href="<?php echo home_url('/becas-y-pasantias'); ?>" class="group flex min-h-[11rem] flex-col justify-between bg-white p-6 transition-colors duration-300 hover:bg-seu hover:text-white">
                 <div class="flex items-start justify-between">
-                    <span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">school</span>
+                    <!--span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">school</span-->
                     <span class="material-symbols-outlined text-[18px] text-[#39436f] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
                 </div>
                 <span class="mt-8 text-base font-normal tracking-tight">Becas</span>
@@ -34,7 +31,7 @@
 
             <a href="<?php echo home_url('/centro-cultural'); ?>" class="group flex min-h-[11rem] flex-col justify-between bg-white p-6 transition-colors duration-300 hover:bg-seu hover:text-white">
                 <div class="flex items-start justify-between">
-                    <span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">museum</span>
+                    <!--span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">museum</span-->
                     <span class="material-symbols-outlined text-[18px] text-[#39436f] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
                 </div>
                 <span class="mt-8 text-base font-normal tracking-tight">Centro Cultural</span>
@@ -42,7 +39,7 @@
 
             <a href="<?php echo home_url('/convocatorias'); ?>" class="group flex min-h-[11rem] flex-col justify-between bg-white p-6 transition-colors duration-300 hover:bg-seu hover:text-white">
                 <div class="flex items-start justify-between">
-                    <span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">campaign</span>
+                    <!--span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">campaign</span-->
                     <span class="material-symbols-outlined text-[18px] text-[#39436f] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
                 </div>
                 <span class="mt-8 text-base font-normal tracking-tight">Convocatorias</span>
@@ -50,7 +47,7 @@
 
             <a href="<?php echo home_url('/premios'); ?>" class="group flex min-h-[11rem] flex-col justify-between bg-white p-6 transition-colors duration-300 hover:bg-seu hover:text-white">
                 <div class="flex items-start justify-between">
-                    <span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">workspace_premium</span>
+                    <!--span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">workspace_premium</span-->
                     <span class="material-symbols-outlined text-[18px] text-[#39436f] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
                 </div>
                 <span class="mt-8 text-base font-normal tracking-tight">Premios</span>
@@ -58,7 +55,7 @@
 
             <a href="#" class="group flex min-h-[11rem] flex-col justify-between bg-white p-6 transition-colors duration-300 hover:bg-seu hover:text-white">
                 <div class="flex items-start justify-between">
-                    <span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">groups</span>
+                    <!--span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">groups</span-->
                     <span class="material-symbols-outlined text-[18px] text-[#39436f] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
                 </div>
                 <span class="mt-8 text-base font-normal tracking-tight">Culturas Comunitarias</span>
@@ -66,7 +63,7 @@
 
             <a href="#contacto" class="group flex min-h-[11rem] flex-col justify-between bg-white p-6 transition-colors duration-300 hover:bg-seu hover:text-white">
                 <div class="flex items-start justify-between">
-                    <span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">mail</span>
+                    <!--span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">mail</span-->
                     <span class="material-symbols-outlined text-[18px] text-[#39436f] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
                 </div>
                 <span class="mt-8 text-base font-normal tracking-tight">Contáctanos</span>
@@ -82,9 +79,6 @@
                 <div>
                     <div class="mb-6 flex items-center justify-between border-b border-white/15 pb-5">
                         <div>
-                            <span class="block text-[11px] font-medium uppercase  text-neutral-400">
-                                Extensión universitaria
-                            </span>
                             <h3 class="mt-1 font-sans text-2xl font-light tracking-tight text-white">
                                 Programas y proyectos
                             </h3>
@@ -144,9 +138,6 @@
 
             <div class="flex flex-col bg-white p-8 sm:p-10 lg:col-span-7">
                 <div class="mb-6 border-b border-neutral-200 pb-5">
-                    <span class="block text-[11px] font-medium uppercase  text-neutral-500">
-                        Red institucional
-                    </span>
                     <h3 class="mt-1 font-sans text-2xl font-light tracking-tight text-ink">
                         Sitios relacionados
                     </h3>
