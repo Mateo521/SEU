@@ -35,7 +35,7 @@ $noticias_query = new WP_Query([
             <div class="grid grid-cols-1 gap-px border border-neutral-200 bg-neutral-200 lg:grid-cols-12">
 
                 <!-- Noticia principal (7 cols) -->
-                <article class="group relative isolate flex min-h-[26rem] flex-col justify-end overflow-hidden bg-neutral-950 lg:col-span-7">
+                <article class="group relative isolate flex min-h-[26rem] flex-col justify-end overflow-hidden bg-seu lg:col-span-7">
                     <?php if (has_post_thumbnail()) : ?>
                         <?php the_post_thumbnail('large', ['class' => 'absolute inset-0 h-full w-full object-cover transition-transform duration-700', 'alt' => '']); ?>
                     <?php endif; ?>

@@ -106,7 +106,7 @@
                 </a>
 
                 <!-- Proyectos Anteriores (Bloque oscuro de archivo) -->
-                <a href="<?php echo esc_url(home_url('/proyectos/anteriores')); ?>" class="group flex flex-col justify-between bg-neutral-950 p-7 text-white transition-colors duration-300 hover:bg-seu focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-white">
+                <a href="<?php echo esc_url(home_url('/proyectos/anteriores')); ?>" class="group flex flex-col justify-between bg-seu p-7 text-white transition-colors duration-300 hover:bg-seu focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-white">
                     <div class="flex items-start justify-between">
                         <span class="material-symbols-outlined text-[24px] text-neutral-300 transition-colors group-hover:text-white [font-variation-settings:'wght'_200]" aria-hidden="true">
                             inventory_2

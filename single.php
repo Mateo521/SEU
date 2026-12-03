@@ -30,7 +30,7 @@ get_header();
                         <span class="text-seu">Noticia Institucional</span>
                         <?php if ($cat_nombre) : ?>
                             <span class="text-neutral-300">/</span>
-                            <span class="bg-neutral-950 px-2.5 py-1 text-[10px] tracking-wider text-white">
+                            <span class="bg-seu px-2.5 py-1 text-[10px] tracking-wider text-white">
                                 <?php echo esc_html($cat_nombre); ?>
                             </span>
                         <?php endif; ?>

@@ -192,7 +192,7 @@ $estado = isset($_GET['contacto']) ? sanitize_text_field($_GET['contacto']) : ''
 
                         <button
                             type="submit"
-                            class="group inline-flex shrink-0 items-center gap-3 bg-neutral-950 px-7 py-3.5 text-sm font-medium text-white transition hover:bg-seu">
+                            class="group inline-flex shrink-0 items-center gap-3 bg-seu px-7 py-3.5 text-sm font-medium text-white transition hover:bg-seu">
                             <span>Enviar consulta</span>
                             <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-0.5 [font-variation-settings:'wght'_300]">east</span>
                         </button>

@@ -1,8 +1,6 @@
 <?php
 
-/**
- * Componente: Institucional y CAEX (Basado en estructura original, estilo editorial)
- */
+
 
 $dependencias_unsl = array(
     array('sigla' => 'UNSL',   'color' => '#1F2449'),
@@ -18,13 +16,13 @@ $dependencias_unsl = array(
 );
 ?>
 
-<section id="institucional" class="border-t border-neutral-200 bg-seu  text-white ">
+<section id="institucional" class="   text-white ">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
         <div class="grid grid-cols-1 gap-px border border-neutral-800 bg-white/15 md:grid-cols-2">
 
-            <!-- BLOQUE 1: INSTITUCIONAL -->
-            <a href="<?php echo esc_url(home_url('/institucional')); ?>" title="Organigrama de la SEU" class="group relative flex min-h-[16rem] flex-col justify-between bg-neutral-950 p-8 transition-colors duration-300 hover:bg-seu sm:p-10">
+        
+            <a href="<?php echo esc_url(home_url('/institucional')); ?>" title="Organigrama de la SEU" class="group relative flex min-h-[16rem] flex-col justify-between bg-seu p-8 transition-colors duration-300 hover:bg-seu sm:p-10">
                 <div class="flex items-start justify-between gap-4">
                     <div class="flex items-center gap-4">
                         <img
@@ -50,9 +48,9 @@ $dependencias_unsl = array(
                 </div>
             </a>
 
-            <!-- BLOQUE 2: CAEX (con guarda de colores de la UNSL integrada) -->
-            <a href="<?php echo esc_url(home_url('/caex')); ?>" title="Comisión asesora de extensión universitaria" class="group relative flex min-h-[16rem] flex-col justify-between bg-neutral-950 p-8 transition-colors duration-300 hover:bg-neutral-900 sm:p-10">
-                <!-- Guarda cromática de dependencias UNSL en el borde superior -->
+            
+            <a href="<?php echo esc_url(home_url('/caex')); ?>" title="Comisión asesora de extensión universitaria" class="group relative flex min-h-[16rem] flex-col justify-between bg-seu p-8 transition-colors duration-300 hover:bg-neutral-900 sm:p-10">
+                
                 <div class="absolute inset-x-0 top-0 flex h-2" aria-hidden="true">
                     <?php foreach ($dependencias_unsl as $dep) : ?>
                         <span class="flex-1" style="background-color: <?php echo esc_attr($dep['color']); ?>;" title="<?php echo esc_attr($dep['sigla']); ?>"></span>

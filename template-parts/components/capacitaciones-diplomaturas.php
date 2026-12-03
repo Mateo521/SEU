@@ -57,7 +57,7 @@ $query_diplomaturas = new WP_Query($args_diplomaturas);
                                 <?php endif; ?>
 
                                 <?php if ($sin_inscripciones) : ?>
-                                    <span class="absolute top-3 left-3 bg-neutral-950 px-2.5 py-1 text-[10px] font-medium uppercase tracking-wider text-white">
+                                    <span class="absolute top-3 left-3 bg-seu px-2.5 py-1 text-[10px] font-medium uppercase tracking-wider text-white">
                                         Cupo lleno
                                     </span>
                                 <?php endif; ?>
@@ -133,7 +133,7 @@ $query_diplomaturas = new WP_Query($args_diplomaturas);
                                 <?php endif; ?>
 
                                 <?php if ($categoria_nombre) : ?>
-                                    <span class="absolute top-3 left-3 bg-neutral-950 px-2.5 py-1 text-[10px] font-medium uppercase tracking-wider text-white">
+                                    <span class="absolute top-3 left-3 bg-seu px-2.5 py-1 text-[10px] font-medium uppercase tracking-wider text-white">
                                         <?php echo esc_html($categoria_nombre); ?>
                                     </span>
                                 <?php endif; ?>

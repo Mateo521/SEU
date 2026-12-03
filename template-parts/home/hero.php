@@ -52,9 +52,9 @@ if ($query_destacado->have_posts()) {
 }
 ?>
 
-<section class="overflow-hidden bg-neutral-950 text-white">
+<section class="overflow-hidden bg-seu text-white">
 
-    <div class="relative flex min-h-screen flex-col justify-between bg-neutral-950">
+    <div class="relative flex min-h-screen flex-col justify-between bg-seu">
 
         <div class="relative flex flex-1 flex-col  justify-end px-6 py-8 sm:px-10 lg:px-14 lg:py-10 min-h-[70vh]">
 
