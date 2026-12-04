@@ -1,7 +1,7 @@
 <?php
 
 /**
- * Componente: Formulario de Reservas
+ * Componente: Formulario de reservas
  */
 ?>
 <form class="grid gap-12 lg:grid-cols-12">
@@ -14,12 +14,16 @@
                 <div class="h-full rounded-sm border border-neutral-300 p-6 transition peer-checked:border-seu peer-checked:ring-1 peer-checked:ring-seu">
                     <h4 class="text-lg font-semibold">Auditorio Mauricio López</h4>
                     <p class="mt-1 text-sm font-medium text-seu">Capacidad: 440 personas</p>
+
+
                     <ul class="mt-4 space-y-1 text-sm text-neutral-600">
                         <li>Escenario: 12m x 6m x 5m</li>
                         <li>Sistema de aro magnético</li>
                         <li>Audio e iluminación</li>
                         <li>Pantalla gigante y proyector</li>
                     </ul>
+
+
                 </div>
             </label>
             <label class="cursor-pointer">

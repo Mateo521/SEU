@@ -72,7 +72,7 @@ $actual = $tabs[$vista];
             </div>
         </header>
 
-        <!-- NAVEGACIÓN POR PESTAÑAS (ENLACES REALES INDEXABLES) -->
+
         <nav aria-label="Secciones del Centro Cultural" class="mb-14 grid grid-cols-1 gap-px border border-neutral-200 bg-neutral-200 sm:grid-cols-3">
             <?php foreach ($tabs as $key => $tab) :
                 $es_activa = ($key === $vista);
@@ -96,12 +96,12 @@ $actual = $tabs[$vista];
             <?php endforeach; ?>
         </nav>
 
-        <!-- CONTENIDO SEGÚN LA URL ACTIVA -->
+
         <?php if ($vista === 'espacios') : ?>
 
             <div class="mb-16 space-y-12">
 
-                <!-- 01. AUDITORIO MAURICIO LÓPEZ -->
+
                 <article class="grid grid-cols-1 border border-neutral-200 bg-white lg:grid-cols-12">
                     <div class="flex flex-col justify-between border-b border-neutral-200 p-8 sm:p-10 lg:order-1 lg:col-span-5 lg:border-b-0 lg:border-r">
                         <div>
@@ -304,7 +304,6 @@ $actual = $tabs[$vista];
 
             </div>
 
-            <!-- Enlazado interno al siguiente paso -->
             <div class="flex flex-col justify-between gap-6 border border-neutral-200 bg-white p-8 sm:flex-row sm:items-center">
                 <div>
                     <h2 class="font-sans text-xl font-light text-ink">¿Querés solicitar un espacio?</h2>
@@ -362,7 +361,7 @@ $actual = $tabs[$vista];
 
             const totalSlides = galeria.querySelectorAll('.swiper-slide').length;
 
-            // Si el espacio tiene 1 sola foto (ej. Microcine), ocultamos la barra de controles
+
             if (totalSlides <= 1) {
                 if (controles) controles.classList.add('hidden');
                 return;

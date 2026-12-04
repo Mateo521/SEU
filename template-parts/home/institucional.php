@@ -22,7 +22,7 @@ $dependencias_unsl = array(
         <div class="grid grid-cols-1 gap-px border border-neutral-800 bg-white/15 md:grid-cols-2">
 
         
-            <a href="<?php echo esc_url(home_url('/institucional')); ?>" title="Organigrama de la SEU" class="group relative flex min-h-[16rem] flex-col justify-between bg-seu p-8 transition-colors duration-300 hover:bg-seu sm:p-10">
+            <a href="<?php echo esc_url(home_url('/institucional')); ?>" title="Organigrama de la SEU" class="group relative flex min-h-[16rem] flex-col justify-between bg-svg-politicas p-8 transition-colors duration-300 hover:bg-seu sm:p-10">
                 <div class="flex items-start justify-between gap-4">
                     <div class="flex items-center gap-4">
                         <img
@@ -49,7 +49,7 @@ $dependencias_unsl = array(
             </a>
 
             
-            <a href="<?php echo esc_url(home_url('/caex')); ?>" title="Comisión asesora de extensión universitaria" class="group relative flex min-h-[16rem] flex-col justify-between bg-seu p-8 transition-colors duration-300 hover:bg-neutral-900 sm:p-10">
+            <a href="<?php echo esc_url(home_url('/caex')); ?>" title="Comisión asesora de extensión universitaria" class="group relative flex min-h-[16rem] flex-col justify-between bg-svg-politicas p-8 transition-colors duration-300 hover:bg-neutral-900 sm:p-10">
                 
                 <div class="absolute inset-x-0 top-0 flex h-2" aria-hidden="true">
                     <?php foreach ($dependencias_unsl as $dep) : ?>

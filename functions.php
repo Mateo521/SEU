@@ -532,7 +532,7 @@ function seu_breadcrumbs()
 
             echo '<li><span class="mx-2 text-neutral-300">/</span><a href="' . home_url('/noticias') . '" class="hover:text-seu transition">Noticias</a></li>';
         }
-        echo '<li><span class="mx-2 text-neutral-300">/</span><span class="text-ink font-semibold truncate max-w-xs inline-block align-bottom" aria-current="page">' . get_the_title() . '</span></li>';
+        echo '<li><span class="mx-2 text-neutral-300">/</span><span class="text-ink font-semibold truncate max-w-2xl inline-block align-bottom" aria-current="page">' . get_the_title() . '</span></li>';
     }
 
     echo '</ol></nav>';

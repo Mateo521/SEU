@@ -12,16 +12,11 @@ get_header();
 
     <?php get_template_part('template-parts/home/noticias'); ?>
 
-
     <?php get_template_part('template-parts/home/institucional'); ?>
 
     <?php get_template_part('template-parts/home/accesos-prioritarios'); ?>
 
     <?php get_template_part('template-parts/home/accesos-frecuentes'); ?>
-
-    
-
-   
 
     <?php get_template_part('template-parts/home/agendas'); ?>
 

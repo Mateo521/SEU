@@ -119,64 +119,7 @@ if ($query_destacado->have_posts()) {
             </div>
         </div>
 
-        <div class="relative z-20 grid grid-cols-1 border-t border-white/10 lg:grid-cols-12">
-
-            <div class="grid grid-cols-1 bg-black sm:grid-cols-12 lg:col-span-5">
-                <div class="relative hidden sm:block sm:col-span-4 bg-neutral-900">
-                    <img
-                        src="<?php echo get_template_directory_uri(); ?>/images/UNSL_-5-7.jpg"
-                        alt="Centro Cultural UNSL"
-                        class="h-full w-full object-cover">
-                </div>
-                <div class="flex flex-col justify-between p-6 sm:col-span-8 sm:p-8">
-                    <span class="font-serif text-4xl leading-none text-white/80" aria-hidden="true">&ldquo;</span>
-
-                    <p class="mt-3 text-sm leading-relaxed text-neutral-300">
-                        Promueve, auspicia y gestiona experiencias de formación, actividades artísticas y académicas, y la ejecución de proyectos que propician la transferencia de conocimientos y herramientas a partir del trabajo de campo de integrantes de la comunidad universitaria, en respuesta a necesidades y problemáticas de distintos sectores de la sociedad.
-                    </p>
-                </div>
-            </div>
-
-            <a href="<?php echo esc_url($destacado_link); ?>" class="group relative min-h-[14rem] overflow-hidden bg-neutral-900 lg:col-span-3">
-                <?php if ($destacado_img) : ?>
-                    <img
-                        src="<?php echo esc_url($destacado_img); ?>"
-                        alt="<?php echo esc_attr($destacado_titulo); ?>"
-                        class="h-full w-full object-cover transition-transform duration-500 group-">
-                <?php else : ?>
-                    <img
-                        src="https://www.unsl.edu.ar/assets/imagenes/poster.webp"
-                        alt="Actividades SEU"
-                        class="h-full w-full object-cover transition-transform duration-500 group-">
-                <?php endif; ?>
-                <div class="absolute inset-0 flex items-end justify-end p-3 bg-black/25 transition group-hover:bg-black/40">
-                    <span class="flex size-12 items-center justify-center rounded border border-white/70 bg-black/40 text-white backdrop-blur-sm transition ">
-                        <span class="material-symbols-outlined text-[24px]">arrow_outward</span>
-                    </span>
-                </div>
-            </a>
-
-            <div class="relative flex flex-col justify-between bg-white p-6 text-neutral-950 sm:p-8 bg-svg-politicas lg:col-span-4">
-                <div>
-                    <span class="text-base font-semibold uppercase tracking-wider text-seu">Próximo destacado</span>
-                    <h2 class="mt-2 font-sans text-2xl font-normal leading-tight tracking-tight text-neutral-950 sm:text-3xl line-clamp-2">
-                        <?php echo esc_html($destacado_titulo); ?>
-                    </h2>
-                    <p class="mt-2 text-sm text-neutral-500">
-                        <?php echo esc_html($destacado_meta); ?>
-                    </p>
-                </div>
-
-                <div class="mt-6 flex items-end justify-between">
-                    <a href="<?php echo esc_url($destacado_link); ?>" class="inline-flex items-center gap-1.5 border-b border-neutral-950 pb-0.5 text-sm font-medium text-neutral-950 transition hover:border-seu hover:text-seu">
-                        Ver detalle
-                        <!--span class="material-symbols-outlined text-[16px]">north_east</span-->
-                    </a>
-                    <!--span class="material-symbols-outlined text-[36px] text-neutral-900 [font-variation-settings:'wght'_200]" aria-hidden="true">asterisk</span-->
-                </div>
-            </div>
-
-        </div>
+        
     </div>
 
 
