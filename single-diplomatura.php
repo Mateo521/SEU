@@ -35,7 +35,7 @@ get_header();
         ));
     ?>
 
-        <!-- Cabecera académica editorial -->
+        
         <header class="border-b border-neutral-200 bg-paper">
             <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
 
@@ -50,7 +50,7 @@ get_header();
 
                 <div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
 
-                    <!-- Información principal (7 cols) -->
+                    
                     <div class="lg:col-span-7">
                         <div class="flex flex-wrap items-center gap-2.5 text-xs">
                             <span class="inline-flex items-center gap-2 font-bold uppercase tracking-[0.16em] text-seu">
@@ -95,7 +95,7 @@ get_header();
                         </div>
                     </div>
 
-                    <!-- Imagen destacada enmarcada (5 cols) -->
+                    
                     <div class="lg:col-span-5">
                         <?php if (has_post_thumbnail()) : ?>
                             <div class="overflow-hidden rounded-sm border border-neutral-200 bg-white p-2 shadow-sm">
@@ -122,11 +122,11 @@ get_header();
             </div>
         </header>
 
-        <!-- Cuerpo de la diplomatura + lateral documental -->
+        
         <article class="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
             <div class="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-14">
 
-                <!-- Contenido académico (8 cols) -->
+                
                 <div class="lg:col-span-8">
                     <div class="mb-6 border-b-2 border-ink pb-3">
                         <h2 class="font-sans text-2xl font-bold tracking-tight text-ink">
@@ -158,7 +158,7 @@ get_header();
                     </div>
                 </div>
 
-                <!-- Columna lateral fija (4 cols): Documentación + Otras diplomaturas -->
+                
                 <aside class="space-y-8 lg:sticky lg:top-28 lg:col-span-4">
 
                     <div class="dark-surface overflow-hidden rounded-sm border-t-4 border-seu bg-ink p-6 text-white sm:p-7">

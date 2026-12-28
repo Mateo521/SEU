@@ -43,7 +43,7 @@
   </div>
 </section>
 
-<!-- Pie institucional -->
+
 <footer class="border-t border-neutral-200  text-ink">
   <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:grid-cols-2 lg:grid-cols-4 sm:px-6 lg:px-8">
 

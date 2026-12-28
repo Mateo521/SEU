@@ -183,7 +183,7 @@ $estado = isset($_GET['contacto']) ? sanitize_text_field($_GET['contacto']) : ''
                     </div>
 
 
-                    <!-- <div class="g-recaptcha" data-sitekey="TU_SITE_KEY"></div> -->
+                    
 
                     <div class="flex flex-col items-start justify-between gap-4 border-t border-neutral-200 pt-6 sm:flex-row sm:items-center">
                         <p class="max-w-sm text-xs leading-relaxed text-neutral-500">

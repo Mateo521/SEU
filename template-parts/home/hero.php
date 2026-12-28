@@ -146,10 +146,10 @@ $pilares_hero = array(
 
 <section aria-labelledby="hero-titulo" class="relative bg-ink text-white">
 
-    <!-- Escenario principal con video institucional -->
+    
     <div class="dark-surface relative flex min-h-[34rem] items-end overflow-hidden bg-ink lg:min-h-[40rem]">
 
-        <!-- Video de presentación institucional -->
+        
         <video
             id="hero-video"
             class="absolute inset-0 z-0 h-full w-full object-cover"
@@ -219,7 +219,7 @@ $pilares_hero = array(
                         </div>
                     </form>
 
-                    <!-- Sugerencias rápidas que disparan búsqueda real o llevan a secciones clave -->
+                    
                     <nav aria-label="Búsquedas y accesos frecuentes" class="mt-4 flex flex-wrap items-center gap-2 text-xs">
                         <span class="mr-1 font-bold uppercase tracking-wider text-neutral-300">Accesos:</span>
                         <a href="<?php echo esc_url(home_url('/diplomaturas')); ?>" class="rounded-sm border border-white/25 bg-black/35 px-3 py-1.5 font-bold text-white backdrop-blur-sm transition-colors hover:border-seu hover:bg-seu">
@@ -238,7 +238,7 @@ $pilares_hero = array(
 
                 </div>
 
-                <!-- Columna derecha (4 cols): Tarjeta compacta "En portada" -->
+                
                 <div class="lg:col-span-4">
                     <aside aria-label="Destacado en portada" class="group relative overflow-hidden rounded-sm border border-white/15 border-t-[3px] border-t-seu bg-[#111113]/90 p-6 backdrop-blur-md transition-colors hover:border-white/30">
                         <div class="flex items-center justify-between gap-2 text-xs">

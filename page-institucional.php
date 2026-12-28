@@ -139,7 +139,7 @@ get_header();
                     </div>
                 </article>
 
-                <!-- FQByF -->
+                
                 <article class="bg-white rounded-sm border border-neutral-200 p-6 flex flex-col transition hover:border-seu">
                     <span class="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-2 block">Facultad</span>
                     <h4 class="font-semibold text-seu text-lg mb-4 leading-tight">Química, Bioquímica y Farmacia</h4>

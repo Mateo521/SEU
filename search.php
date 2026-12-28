@@ -81,7 +81,7 @@ $secciones_portal = array(
 
 <main id="contenido" class="bg-white text-ink">
 
-    <!-- Cabecera institucional oscura con buscador destacado -->
+    
     <header class="dark-surface border-b-4 border-seu bg-ink text-white">
         <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
 
@@ -125,7 +125,7 @@ $secciones_portal = array(
                     </p>
                 <?php endif; ?>
 
-                <!-- Formulario principal de búsqueda -->
+                
                 <form role="search" method="get" action="<?php echo esc_url(home_url('/')); ?>" class="mt-7">
                     <label for="pagina-busqueda-input" class="sr-only">Término de búsqueda</label>
                     <div class="flex flex-col gap-2 sm:flex-row sm:gap-0 sm:overflow-hidden sm:rounded-sm">
@@ -153,7 +153,7 @@ $secciones_portal = array(
         </div>
     </header>
 
-    <!-- Barra de filtros por tipo de contenido -->
+    
     <?php if ($termino !== '' && $conteos['all'] > 0) : ?>
         <nav aria-label="Filtrar resultados por tipo de contenido" class="border-b border-neutral-200 bg-paper">
             <div class="mx-auto max-w-7xl px-4 py-3.5 sm:px-6 lg:px-8">
@@ -185,11 +185,11 @@ $secciones_portal = array(
         </nav>
     <?php endif; ?>
 
-    <!-- Cuerpo de resultados + columna lateral -->
+    
     <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
         <div class="grid grid-cols-1 items-start gap-12 lg:grid-cols-12">
 
-            <!-- Resultados (8 cols) -->
+            
             <div class="lg:col-span-8">
 
                 <?php if ($termino !== '' && have_posts()) : ?>
@@ -278,7 +278,7 @@ $secciones_portal = array(
                         <?php endwhile; ?>
                     </div>
 
-                    <!-- Paginación accesible -->
+                    
                     <?php
                     $pagination = paginate_links(array(
                         'total'     => $wp_query->max_num_pages,
@@ -308,7 +308,7 @@ $secciones_portal = array(
 
                 <?php else : ?>
 
-                    <!-- Estado vacío o inicio de búsqueda -->
+                    
                     <div class="rounded-sm border border-neutral-200 border-t-4 border-t-seu bg-paper p-8 sm:p-10">
                         <span class="material-symbols-outlined text-[36px] text-seu" aria-hidden="true">
                             <?php echo $termino !== '' ? 'search_off' : 'manage_search'; ?>
@@ -361,7 +361,7 @@ $secciones_portal = array(
 
             </div>
 
-            <!-- Columna lateral (4 cols): Búsquedas rápidas + Secciones del portal -->
+            
             <aside class="space-y-6 lg:sticky lg:top-28 lg:col-span-4">
 
                 <div class="rounded-sm border border-neutral-200 bg-paper p-6">

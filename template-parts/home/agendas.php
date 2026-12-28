@@ -146,7 +146,7 @@ $total_espacios = count($espacios_cc);
 <section id="agendas" aria-labelledby="agendas-heading" class="border-t border-neutral-200 bg-white py-16 text-ink sm:py-20">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
-        <!-- PARTE 1: AGENDA SEU -->
+        
         <div class="mb-8 flex flex-col justify-between gap-5 border-b-2 border-ink pb-5 lg:flex-row lg:items-end">
             <div>
                 <p class="inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.16em] text-seu">
@@ -247,10 +247,10 @@ $total_espacios = count($espacios_cc);
             </div>
         <?php endif; ?>
 
-        <!-- PARTE 2: CENTRO CULTURAL UNSL — SWIPER DE ESPACIOS (MINIMALISTA) -->
+        
         <aside id="reservas" aria-labelledby="centro-cultural-heading" class="dark-surface mt-14 overflow-hidden rounded-sm bg-ink text-white">
 
-            <!-- Cabecera limpia + controles del Swiper exterior de salas -->
+            
             <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 px-6 py-5 sm:px-8">
                 <div>
                     <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-neutral-400">
@@ -284,7 +284,7 @@ $total_espacios = count($espacios_cc);
                 </div>
             </div>
 
-            <!-- Swiper exterior: desplaza cada espacio completo hacia izquierda/derecha -->
+            
             <div class="swiper cc-espacios-outer-swiper">
                 <div class="swiper-wrapper">
                     <?php foreach ($espacios_cc as $esp) :
@@ -293,7 +293,7 @@ $total_espacios = count($espacios_cc);
                         <div class="swiper-slide">
                             <div class="grid grid-cols-1 lg:grid-cols-12">
 
-                                <!-- Swiper interior de fotografías de la sala (7 cols) -->
+                                
                                 <div class="cc-inner-wrap relative bg-black lg:col-span-7">
                                     <div class="swiper cc-fotos-inner-swiper aspect-[16/10] w-full">
                                         <div class="swiper-wrapper">
@@ -310,7 +310,7 @@ $total_espacios = count($espacios_cc);
                                     </div>
 
                                     <?php if ($total_imgs > 1) : ?>
-                                        <!-- Controles minimalistas de fotos -->
+                                        
                                         <div class="flex items-center justify-between border-t border-white/10 bg-[#141418] px-5 py-2.5 text-xs">
                                             <span class="cc-inner-counter font-bold tabular-nums text-neutral-300">
                                                 Foto 1 de <?php echo esc_html($total_imgs); ?>
@@ -380,7 +380,7 @@ $total_espacios = count($espacios_cc);
                 </div>
             </div>
 
-            <!-- Indicador sutil inferior del carrusel de salas -->
+            
             <div class="flex items-center justify-between border-t border-white/10 bg-[#111113] px-6 py-3 sm:px-8">
                 <div class="cc-outer-pagination flex items-center gap-2"></div>
                 <a

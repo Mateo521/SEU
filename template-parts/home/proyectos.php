@@ -21,7 +21,7 @@
 
         <div class="grid grid-cols-1 gap-px border border-neutral-200 bg-neutral-200 lg:grid-cols-12">
 
-            <!-- IZQUIERDA (7 cols): Proyectos + Modalidades -->
+            
             <div class="flex flex-col justify-between bg-white p-8 sm:p-10 lg:col-span-7">
                 <div>
                     <div class="mb-4 flex items-center justify-between text-xs font-medium uppercase tracking-[0.2em]">
@@ -63,7 +63,7 @@
                     </ul>
                 </div>
 
-                <!-- Sub-bloque Programas al pie para equilibrar columnas -->
+                
                 <div class="mt-8 flex flex-col justify-between gap-4 bg-neutral-50 p-6 sm:flex-row sm:items-center border border-neutral-200">
                     <div>
                         <h4 class="font-sans text-lg font-medium text-ink">Programas</h4>
@@ -78,10 +78,10 @@
                 </div>
             </div>
 
-            <!-- DERECHA (5 cols): Convocatorias 2027 + Rendición de subsidios -->
+            
             <div class="flex flex-col gap-px bg-neutral-200 lg:col-span-5">
 
-                <!-- Convocatorias 2027 en color SEU -->
+                
                 <div class="flex flex-1 flex-col justify-between bg-seu p-8 text-white sm:p-10">
                     <div>
                         <span class="inline-block border border-white/30 bg-white/10 px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.2em] text-white">
@@ -106,7 +106,7 @@
                     </div>
                 </div>
 
-                <!-- Rendición de subsidios -->
+                
                 <div class="flex flex-col justify-between bg-white p-8 sm:p-10">
                     <div>
                         <div class="mb-3 flex items-center justify-between text-xs font-medium uppercase tracking-[0.2em]">

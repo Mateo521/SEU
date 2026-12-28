@@ -75,7 +75,7 @@ $horas_dia = array('08:00', '09:00', '10:00', '11:00', '12:00', '13:00', '14:00'
 
 <div class="space-y-6">
 
-    <!-- Barra de filtros y leyenda -->
+    
     <div class="flex flex-col justify-between gap-5 rounded-sm border border-neutral-200 border-l-4 border-l-seu bg-paper p-5 lg:flex-row lg:items-end">
         <form id="form-filtros-calendario" method="GET" class="grid flex-1 grid-cols-1 gap-4 sm:grid-cols-3">
             <div>
@@ -100,7 +100,7 @@ $horas_dia = array('08:00', '09:00', '10:00', '11:00', '12:00', '13:00', '14:00'
             </div>
         </form>
 
-        <!-- Leyenda visual -->
+        
         <div class="flex flex-wrap items-center gap-4 border-t border-neutral-200 pt-4 text-xs font-bold lg:border-t-0 lg:pt-0">
             <span class="inline-flex items-center gap-2 text-emerald-900">
                 <span class="h-2.5 w-2.5 rounded-full bg-emerald-600" aria-hidden="true"></span>
@@ -118,7 +118,7 @@ $horas_dia = array('08:00', '09:00', '10:00', '11:00', '12:00', '13:00', '14:00'
         </div>
     </div>
 
-    <!-- Tabla responsiva con columna horaria fija -->
+    
     <div class="overflow-x-auto rounded-sm border border-neutral-200 bg-white">
         <table class="w-full border-collapse text-left text-sm whitespace-nowrap">
             <thead>

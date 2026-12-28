@@ -21,7 +21,7 @@ $dependencias_unsl = array(
 <section id="institucional" aria-labelledby="institucional-heading" class="dark-surface bg-ink py-16 text-white sm:py-24">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
-        <!-- Bloque superior: Declaración institucional (7 cols) + Columna CAEX (5 cols) -->
+        
         <div class="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-14">
 
             <div class="lg:col-span-7">

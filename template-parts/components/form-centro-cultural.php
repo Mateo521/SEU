@@ -33,7 +33,7 @@ $requerimientos = array(
     <input type="hidden" name="action" value="procesar_reserva_cc">
     <?php wp_nonce_field('reserva_cc_nonce', 'reserva_nonce'); ?>
 
-    <!-- Paso 01: Datos del solicitante -->
+    
     <fieldset class="grid grid-cols-1 gap-8 border-t-2 border-ink pt-8 lg:grid-cols-12">
         <div class="lg:col-span-4">
             <span class="text-xs font-bold uppercase tracking-[0.16em] text-seu">Paso 01</span>
@@ -81,7 +81,7 @@ $requerimientos = array(
         </div>
     </fieldset>
 
-    <!-- Paso 02: Detalles de la actividad -->
+    
     <fieldset class="grid grid-cols-1 gap-8 border-t border-neutral-300 pt-8 lg:grid-cols-12">
         <div class="lg:col-span-4">
             <span class="text-xs font-bold uppercase tracking-[0.16em] text-seu">Paso 02</span>
@@ -135,7 +135,7 @@ $requerimientos = array(
         </div>
     </fieldset>
 
-    <!-- Paso 03: Requerimientos técnicos -->
+    
     <fieldset class="grid grid-cols-1 gap-8 border-t border-neutral-300 pt-8 lg:grid-cols-12">
         <div class="lg:col-span-4">
             <span class="text-xs font-bold uppercase tracking-[0.16em] text-seu">Paso 03</span>
@@ -164,7 +164,7 @@ $requerimientos = array(
         </div>
     </fieldset>
 
-    <!-- Notas importantes y botón de envío -->
+    
     <div class="grid grid-cols-1 gap-8 border-t border-neutral-300 pt-8 lg:grid-cols-12">
         <div class="lg:col-span-4">
             <span class="text-xs font-bold uppercase tracking-[0.16em] text-[#52525b]">Condiciones</span>

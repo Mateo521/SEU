@@ -31,7 +31,7 @@ get_header();
         });
     ?>
 
-        <!-- Cabecera oscura institucional de curso -->
+        
         <header class="dark-surface border-b-4 border-seu bg-ink text-white">
             <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
 
@@ -103,7 +103,7 @@ get_header();
                     </div>
                 </div>
 
-                <!-- Banda de datos clave de la capacitación -->
+                
                 <?php if (!empty($datos_rapidos)) : ?>
                     <dl class="mt-10 grid grid-cols-1 gap-4 border-t border-white/15 pt-7 sm:grid-cols-2 lg:grid-cols-4">
                         <?php foreach ($datos_rapidos as $dato) : ?>
@@ -125,11 +125,11 @@ get_header();
             </div>
         </header>
 
-        <!-- Cuerpo principal: Programa + Formulario (8 cols) y Ficha + Afiche (4 cols) -->
+        
         <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
             <div class="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-14">
 
-                <!-- Columna izquierda (8 cols) -->
+                
                 <div class="lg:col-span-8">
 
                     <section aria-labelledby="programa-heading">
@@ -151,7 +151,7 @@ get_header();
                         </div>
                     </section>
 
-                    <!-- Sección de Inscripción -->
+                    
                     <section id="inscripcion" aria-labelledby="inscripcion-heading" class="mt-14 scroll-mt-28 border-t-2 border-ink pt-10">
                         <?php if ($sin_inscripciones) : ?>
                             <div class="rounded-sm border border-neutral-200 border-l-4 border-l-ink bg-paper p-6 sm:p-8" role="status">
@@ -183,7 +183,7 @@ get_header();
 
                 </div>
 
-                <!-- Columna lateral fija (4 cols): Afiche + Ficha completa -->
+                
                 <aside class="space-y-6 lg:sticky lg:top-28 lg:col-span-4">
 
                     <?php if (has_post_thumbnail()) : ?>

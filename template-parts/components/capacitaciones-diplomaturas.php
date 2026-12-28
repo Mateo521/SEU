@@ -25,7 +25,7 @@ $query_diplomaturas = new WP_Query($args_diplomaturas);
 <section class="border-t border-neutral-200 <?php echo esc_attr($bg_class); ?> py-6 text-ink">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
-        <!-- CAPACITACIONES -->
+        
         <div id="capacitaciones">
             <div class="mb-10 flex flex-col justify-between gap-4 border-b border-neutral-300 pb-6 sm:flex-row sm:items-end">
                 <div>
@@ -100,7 +100,7 @@ $query_diplomaturas = new WP_Query($args_diplomaturas);
             <?php endif; ?>
         </div>
 
-        <!-- DIPLOMATURAS -->
+        
         <div id="diplomaturas" class="mt-20">
             <div class="mb-10 flex flex-col justify-between gap-4 border-b border-neutral-300 pb-6 sm:flex-row sm:items-end">
                 <div>

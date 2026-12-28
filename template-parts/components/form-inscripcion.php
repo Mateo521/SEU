@@ -85,7 +85,7 @@ if (empty($arancel) || stripos($arancel, 'gratuito') !== false || stripos($aranc
         <?php endif; ?>
     </div>
 
-    <!-- Campos del formulario -->
+    
     <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
 
         <div>

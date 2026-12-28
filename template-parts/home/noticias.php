@@ -90,7 +90,7 @@ $noticias_query = new WP_Query(array(
                 </div>
             </article>
 
-            <!-- Nivel 2: 3 notas secundarias en columnas horizontales equilibradas -->
+            
             <?php if ($noticias_query->post_count > 1) : ?>
                 <div class="grid grid-cols-1 gap-8 border-t border-neutral-200 pt-10 md:grid-cols-3">
                     <?php while ($noticias_query->have_posts()) : $noticias_query->the_post();

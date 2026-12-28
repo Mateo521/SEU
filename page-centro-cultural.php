@@ -114,7 +114,7 @@ $espacios = array(
 
 <main id="contenido" class="bg-white text-ink">
 
-    <!-- Cabecera arquitectónica oscura -->
+    
     <header class="dark-surface bg-ink text-white">
         <div class="mx-auto max-w-7xl px-4 pt-12 pb-10 sm:px-6 sm:pt-16 sm:pb-12 lg:px-8">
 
@@ -129,7 +129,7 @@ $espacios = array(
                     </p>
                 </div>
 
-                <!-- Acceso a Ordenanza PDF -->
+                
                 <div class="lg:col-span-4 lg:flex lg:justify-end">
                     <a
                         href="http://seu.unsl.edu.ar/application/assets/doc/Ordenanza-USO-CENTRO-CULTURAL.pdf"
@@ -150,7 +150,7 @@ $espacios = array(
 
         </div>
 
-        <!-- Navegación integrada de 3 vistas -->
+        
         <nav aria-label="Secciones del Centro Cultural" class="border-t border-white/15 bg-black/25">
             <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <div class="grid grid-cols-1 sm:grid-cols-3">
@@ -183,7 +183,7 @@ $espacios = array(
 
     <?php if ($vista === 'espacios') : ?>
 
-        <!-- Índice rápido de salas -->
+        
         <div class="border-b border-neutral-200 bg-paper">
             <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
                 <span class="text-xs font-bold uppercase tracking-[0.16em] text-[#52525b]">Recorrido por salas:</span>
@@ -201,7 +201,7 @@ $espacios = array(
             </div>
         </div>
 
-        <!-- Secciones editoriales a ancho completo para cada espacio -->
+        
         <?php foreach ($espacios as $esp_index => $esp) :
             $total_imgs = count($esp['imagenes']);
             $cols_specs = count($esp['specs']) === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4';
@@ -213,7 +213,7 @@ $espacios = array(
 
                 <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
-                    <!-- Encabezado de sala -->
+                    
                     <div class="mb-8 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
                         <div class="max-w-3xl">
                             <div class="flex items-center gap-3">
@@ -249,7 +249,7 @@ $espacios = array(
                         </div>
                     </div>
 
-                    <!-- Galería panorámica Swiper + tira de miniaturas interactivas -->
+                    
                     <div
                         class="cc-gallery-module"
                         data-gallery-id="gallery-<?php echo esc_attr($esp['id']); ?>"
@@ -257,7 +257,7 @@ $espacios = array(
                         aria-roledescription="<?php echo $total_imgs > 1 ? 'carrusel de fotografías' : 'fotografía'; ?>"
                         aria-label="Galería fotográfica de <?php echo esc_attr($esp['titulo']); ?>">
 
-                        <!-- Escenario principal -->
+                        
                         <div class="relative overflow-hidden rounded-sm border border-neutral-200 bg-ink">
                             <div class="swiper cc-main-swiper aspect-[16/9] max-h-[34rem] w-full">
                                 <div class="swiper-wrapper">
@@ -273,7 +273,7 @@ $espacios = array(
                                 </div>
                             </div>
 
-                            <!-- Barra de control inferior sólida (contraste garantizado) -->
+                            
                             <div class="dark-surface flex flex-wrap items-center justify-between gap-3 border-t border-white/15 bg-ink px-4 py-3 text-white sm:px-6">
                                 <p class="cc-slide-caption min-w-0 flex-1 truncate text-xs font-bold text-neutral-200 sm:text-sm" aria-live="polite">
                                     <?php echo esc_html($esp['imagenes'][0]['alt']); ?>
@@ -318,7 +318,7 @@ $espacios = array(
                             </div>
                         </div>
 
-                        <!-- Tira de miniaturas interactivas (solo si hay más de 1 foto) -->
+                        
                         <?php if ($total_imgs > 1) : ?>
                             <div class="swiper cc-thumbs-swiper mt-3">
                                 <div class="swiper-wrapper">
@@ -342,7 +342,7 @@ $espacios = array(
 
                     </div>
 
-                    <!-- Grilla horizontal de especificaciones técnicas -->
+                    
                     <dl class="mt-9 grid grid-cols-1 gap-6 sm:grid-cols-2 <?php echo esc_attr($cols_specs); ?>">
                         <?php foreach ($esp['specs'] as $spec) :
                             $es_destacado = !empty($spec['highlight']);
@@ -363,7 +363,7 @@ $espacios = array(
             </section>
         <?php endforeach; ?>
 
-        <!-- Banda final: Proceso de reserva en 3 pasos -->
+        
         <section aria-labelledby="proceso-reserva-heading" class="dark-surface bg-ink py-14 text-white sm:py-16">
             <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
@@ -406,7 +406,7 @@ $espacios = array(
             </div>
         </section>
 
-        <!-- Visor Lightbox accesible (nativo <dialog>) -->
+        
         <dialog id="cc-lightbox" class="m-auto w-[94vw] max-w-5xl rounded-sm bg-ink p-0 text-white shadow-2xl backdrop:bg-black/85">
             <div class="flex items-center justify-between border-b border-white/15 px-5 py-3.5">
                 <p id="cc-lightbox-caption" class="truncate text-sm font-bold text-neutral-200"></p>

@@ -81,7 +81,7 @@ $sitios_relacionados = array(
             </div>
         </div>
 
-        <!-- Galería aireada de organismos y redes vinculadas -->
+        
         <div class="mt-14">
             <div class="mb-6 flex flex-col justify-between gap-2 border-b border-neutral-200 pb-4 sm:flex-row sm:items-end">
                 <h2 id="red-heading" class="font-sans text-xl font-bold tracking-tight text-ink sm:text-2xl">
