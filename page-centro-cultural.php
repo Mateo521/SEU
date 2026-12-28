@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Template Name: Página centro cultural
  * Diseño arquitectónico editorial para el Centro Cultural UNSL:
@@ -66,7 +67,7 @@ $espacios = array(
         'specs'      => array(
             array('icon' => 'groups',       'label' => 'Capacidad',    'valor' => '430 butacas numeradas', 'highlight' => true),
             array('icon' => 'architecture', 'label' => 'Escenario',    'valor' => '12 m de boca × 6 m de fondo × 5 m de altura'),
-            array('icon' => 'hearing',      'label' => 'Accesibilidad','valor' => 'Sistema de Aro Magnético instalado'),
+            array('icon' => 'hearing',      'label' => 'Accesibilidad', 'valor' => 'Sistema de Aro Magnético instalado'),
             array('icon' => 'speaker',      'label' => 'Equipamiento', 'valor' => 'Climatización, sonido e iluminación profesional, pantalla gigante y camarines'),
         ),
     ),
@@ -114,13 +115,13 @@ $espacios = array(
 
 <main id="contenido" class="bg-white text-ink">
 
-    
+
     <header class="dark-surface bg-ink text-white">
         <div class="mx-auto max-w-7xl px-4 pt-12 pb-10 sm:px-6 sm:pt-16 sm:pb-12 lg:px-8">
 
             <div class="grid grid-cols-1 items-end gap-8 lg:grid-cols-12">
                 <div class="lg:col-span-8">
-                    
+
                     <h1 class="mt-3 font-sans text-3xl font-bold leading-[1.08] tracking-[-0.02em] text-white sm:text-5xl">
                         <?php echo esc_html($actual['h1']); ?>
                     </h1>
@@ -129,7 +130,7 @@ $espacios = array(
                     </p>
                 </div>
 
-                
+
                 <div class="lg:col-span-4 lg:flex lg:justify-end">
                     <a
                         href="http://seu.unsl.edu.ar/application/assets/doc/Ordenanza-USO-CENTRO-CULTURAL.pdf"
@@ -150,7 +151,7 @@ $espacios = array(
 
         </div>
 
-        
+
         <nav aria-label="Secciones del Centro Cultural" class="border-t border-white/15 bg-black/25">
             <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <div class="grid grid-cols-1 sm:grid-cols-3">
@@ -165,7 +166,7 @@ $espacios = array(
                                 <span class="pointer-events-none absolute inset-x-0 top-0 h-[3px] bg-seu" aria-hidden="true"></span>
                             <?php endif; ?>
                             <span class="flex items-center gap-3">
-                                
+
                                 <span class="material-symbols-outlined text-[19px] <?php echo $es_activa ? 'text-seu' : 'text-neutral-400 group-hover:text-white'; ?>" aria-hidden="true">
                                     <?php echo esc_html($tab['icono']); ?>
                                 </span>
@@ -183,7 +184,7 @@ $espacios = array(
 
     <?php if ($vista === 'espacios') : ?>
 
-        
+
         <div class="border-b border-neutral-200 bg-paper">
             <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
                 <span class="text-xs font-bold uppercase tracking-[0.16em] text-[#52525b]">Recorrido por salas:</span>
@@ -192,7 +193,7 @@ $espacios = array(
                         <a
                             href="#<?php echo esc_attr($esp['id']); ?>"
                             class="inline-flex items-center gap-2 rounded-sm border border-neutral-300 bg-white px-3.5 py-1.5 text-xs font-bold text-ink transition-colors hover:border-seu hover:text-seu">
-                            
+
                             <span><?php echo esc_html($esp['titulo']); ?></span>
                             <span class="hidden text-[#57575e] sm:inline">· <?php echo esc_html($esp['destacado']); ?></span>
                         </a>
@@ -201,7 +202,7 @@ $espacios = array(
             </div>
         </div>
 
-        
+
         <?php foreach ($espacios as $esp_index => $esp) :
             $total_imgs = count($esp['imagenes']);
             $cols_specs = count($esp['specs']) === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4';
@@ -213,11 +214,11 @@ $espacios = array(
 
                 <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
-                    
+
                     <div class="mb-8 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
                         <div class="max-w-3xl">
                             <div class="flex items-center gap-3">
-                                
+
                                 <span class="h-5 w-px bg-neutral-300" aria-hidden="true"></span>
                                 <span class="text-xs font-bold uppercase tracking-[0.16em] text-[#52525b]">
                                     <?php echo esc_html($esp['kicker']); ?>
@@ -249,7 +250,7 @@ $espacios = array(
                         </div>
                     </div>
 
-                    
+
                     <div
                         class="cc-gallery-module"
                         data-gallery-id="gallery-<?php echo esc_attr($esp['id']); ?>"
@@ -257,7 +258,7 @@ $espacios = array(
                         aria-roledescription="<?php echo $total_imgs > 1 ? 'carrusel de fotografías' : 'fotografía'; ?>"
                         aria-label="Galería fotográfica de <?php echo esc_attr($esp['titulo']); ?>">
 
-                        
+
                         <div class="relative overflow-hidden rounded-sm border border-neutral-200 bg-ink">
                             <div class="swiper cc-main-swiper aspect-[16/9] max-h-[34rem] w-full">
                                 <div class="swiper-wrapper">
@@ -273,7 +274,7 @@ $espacios = array(
                                 </div>
                             </div>
 
-                            
+
                             <div class="dark-surface flex flex-wrap items-center justify-between gap-3 border-t border-white/15 bg-ink px-4 py-3 text-white sm:px-6">
                                 <p class="cc-slide-caption min-w-0 flex-1 truncate text-xs font-bold text-neutral-200 sm:text-sm" aria-live="polite">
                                     <?php echo esc_html($esp['imagenes'][0]['alt']); ?>
@@ -318,7 +319,7 @@ $espacios = array(
                             </div>
                         </div>
 
-                        
+
                         <?php if ($total_imgs > 1) : ?>
                             <div class="swiper cc-thumbs-swiper mt-3">
                                 <div class="swiper-wrapper">
@@ -342,7 +343,7 @@ $espacios = array(
 
                     </div>
 
-                    
+
                     <dl class="mt-9 grid grid-cols-1 gap-6 sm:grid-cols-2 <?php echo esc_attr($cols_specs); ?>">
                         <?php foreach ($esp['specs'] as $spec) :
                             $es_destacado = !empty($spec['highlight']);
@@ -363,14 +364,12 @@ $espacios = array(
             </section>
         <?php endforeach; ?>
 
-        
+
         <section aria-labelledby="proceso-reserva-heading" class="dark-surface bg-ink py-14 text-white sm:py-16">
             <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
                     <div class="lg:col-span-5">
-                        <p class="text-xs font-bold uppercase tracking-[0.16em] text-seu-light">
-                            Gestión en línea
-                        </p>
+                        
                         <h2 id="proceso-reserva-heading" class="mt-2 font-sans text-2xl font-bold tracking-tight text-white sm:text-3xl">
                             ¿Cómo reservar un espacio del Centro Cultural?
                         </h2>
@@ -387,17 +386,17 @@ $espacios = array(
 
                     <ol class="grid grid-cols-1 gap-4 sm:grid-cols-3 lg:col-span-7">
                         <li class="rounded-sm border border-white/15 bg-white/[0.04] p-5">
-                            <span class="block text-xs font-bold tabular-nums text-seu-light">PASO 1</span>
+
                             <strong class="mt-1.5 block text-base font-bold text-white">Verificá fechas</strong>
                             <p class="mt-1 text-xs leading-relaxed text-neutral-300">Revisá el calendario de ocupación por sala, día y horario.</p>
                         </li>
                         <li class="rounded-sm border border-white/15 bg-white/[0.04] p-5">
-                            <span class="block text-xs font-bold tabular-nums text-seu-light">PASO 2</span>
+
                             <strong class="mt-1.5 block text-base font-bold text-white">Completá los datos</strong>
                             <p class="mt-1 text-xs leading-relaxed text-neutral-300">Detallá tu actividad, horarios de armado y requerimientos técnicos.</p>
                         </li>
                         <li class="rounded-sm border border-white/15 bg-white/[0.04] p-5">
-                            <span class="block text-xs font-bold tabular-nums text-seu-light">PASO 3</span>
+
                             <strong class="mt-1.5 block text-base font-bold text-white">Confirmación SEU</strong>
                             <p class="mt-1 text-xs leading-relaxed text-neutral-300">Recibirás la respuesta oficial por correo dentro de las 75 horas hábiles.</p>
                         </li>
@@ -406,7 +405,7 @@ $espacios = array(
             </div>
         </section>
 
-        
+
         <dialog id="cc-lightbox" class="m-auto w-[94vw] max-w-5xl rounded-sm bg-ink p-0 text-white shadow-2xl backdrop:bg-black/85">
             <div class="flex items-center justify-between border-b border-white/15 px-5 py-3.5">
                 <p id="cc-lightbox-caption" class="truncate text-sm font-bold text-neutral-200"></p>
@@ -429,7 +428,7 @@ $espacios = array(
             <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <?php get_template_part('template-parts/components/calendario-centro-cultural'); ?>
 
-                <div class="mt-10 flex flex-col justify-between gap-4 rounded-sm border border-neutral-200 border-l-4 border-l-seu bg-paper p-6 sm:flex-row sm:items-center">
+                <div class="mt-10 flex flex-col justify-between gap-4 rounded-sm border border-neutral-200   bg-paper p-6 sm:flex-row sm:items-center">
                     <div>
                         <p class="text-base font-bold text-ink">¿Encontraste la fecha disponible para tu actividad?</p>
                         <p class="mt-1 text-sm text-[#404045]">Continuá al formulario para enviar tu solicitud formal de reserva.</p>
@@ -457,149 +456,153 @@ $espacios = array(
 </main>
 
 <?php if ($vista === 'espacios') : ?>
-<script>
-    document.addEventListener('DOMContentLoaded', function() {
-        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        const lightbox      = document.getElementById('cc-lightbox');
-        const lightboxImg   = document.getElementById('cc-lightbox-img');
-        const lightboxCap   = document.getElementById('cc-lightbox-caption');
-        const lightboxClose = document.getElementById('cc-lightbox-close');
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            const lightbox = document.getElementById('cc-lightbox');
+            const lightboxImg = document.getElementById('cc-lightbox-img');
+            const lightboxCap = document.getElementById('cc-lightbox-caption');
+            const lightboxClose = document.getElementById('cc-lightbox-close');
 
-        function abrirLightbox(src, alt) {
-            if (!lightbox || !lightboxImg) return;
-            lightboxImg.src = src;
-            lightboxImg.alt = alt || '';
-            if (lightboxCap) lightboxCap.textContent = alt || '';
-            lightbox.showModal();
-        }
-
-        if (lightboxClose && lightbox) {
-            lightboxClose.addEventListener('click', () => lightbox.close());
-            lightbox.addEventListener('click', (e) => {
-                if (e.target === lightbox) lightbox.close();
-            });
-        }
-
-        const modules = document.querySelectorAll('.cc-gallery-module');
-        const pad2 = (n) => String(n).padStart(2, '0');
-
-        modules.forEach((mod) => {
-            const mainEl    = mod.querySelector('.cc-main-swiper');
-            const thumbsEl  = mod.querySelector('.cc-thumbs-swiper');
-            const prevBtn   = mod.querySelector('.cc-prev-btn');
-            const nextBtn   = mod.querySelector('.cc-next-btn');
-            const toggleBtn = mod.querySelector('.cc-autoplay-btn');
-            const zoomBtn   = mod.querySelector('.cc-zoom-btn');
-            const counterEl = mod.querySelector('.cc-counter');
-            const captionEl = mod.querySelector('.cc-slide-caption');
-            const slides    = mainEl ? mainEl.querySelectorAll('.swiper-slide') : [];
-
-            if (!mainEl || slides.length === 0) return;
-
-            function getActiveImg() {
-                const activeSlide = mainEl.querySelector('.swiper-slide-active img') || slides[0].querySelector('img');
-                return activeSlide;
+            function abrirLightbox(src, alt) {
+                if (!lightbox || !lightboxImg) return;
+                lightboxImg.src = src;
+                lightboxImg.alt = alt || '';
+                if (lightboxCap) lightboxCap.textContent = alt || '';
+                lightbox.showModal();
             }
 
-            if (zoomBtn) {
-                zoomBtn.addEventListener('click', () => {
-                    const img = getActiveImg();
-                    if (img) abrirLightbox(img.src, img.alt);
+            if (lightboxClose && lightbox) {
+                lightboxClose.addEventListener('click', () => lightbox.close());
+                lightbox.addEventListener('click', (e) => {
+                    if (e.target === lightbox) lightbox.close();
                 });
             }
 
-            if (slides.length <= 1 || typeof Swiper === 'undefined') return;
+            const modules = document.querySelectorAll('.cc-gallery-module');
+            const pad2 = (n) => String(n).padStart(2, '0');
 
-            let thumbsSwiper = null;
-            const thumbButtons = thumbsEl ? thumbsEl.querySelectorAll('.cc-thumb-btn') : [];
+            modules.forEach((mod) => {
+                const mainEl = mod.querySelector('.cc-main-swiper');
+                const thumbsEl = mod.querySelector('.cc-thumbs-swiper');
+                const prevBtn = mod.querySelector('.cc-prev-btn');
+                const nextBtn = mod.querySelector('.cc-next-btn');
+                const toggleBtn = mod.querySelector('.cc-autoplay-btn');
+                const zoomBtn = mod.querySelector('.cc-zoom-btn');
+                const counterEl = mod.querySelector('.cc-counter');
+                const captionEl = mod.querySelector('.cc-slide-caption');
+                const slides = mainEl ? mainEl.querySelectorAll('.swiper-slide') : [];
 
-            if (thumbsEl) {
-                thumbsSwiper = new Swiper(thumbsEl, {
-                    spaceBetween: 10,
-                    slidesPerView: 3,
-                    watchSlidesProgress: true,
-                    breakpoints: {
-                        640:  { slidesPerView: 4 },
-                        1024: { slidesPerView: Math.min(5, slides.length) },
-                    },
-                });
-            }
+                if (!mainEl || slides.length === 0) return;
 
-            function syncUI(realIdx) {
-                if (counterEl) {
-                    counterEl.textContent = pad2(realIdx + 1) + ' / ' + pad2(slides.length);
-                }
-                const targetImg = slides[realIdx] ? slides[realIdx].querySelector('img') : null;
-                if (captionEl && targetImg) {
-                    captionEl.textContent = targetImg.alt || '';
-                }
-                thumbButtons.forEach((btn, idx) => {
-                    const isActive = idx === realIdx;
-                    btn.classList.toggle('border-seu', isActive);
-                    btn.classList.toggle('opacity-100', isActive);
-                    btn.classList.toggle('border-transparent', !isActive);
-                    btn.classList.toggle('opacity-65', !isActive);
-                });
-            }
-
-            const mainSwiper = new Swiper(mainEl, {
-                loop: true,
-                grabCursor: true,
-                speed: prefersReducedMotion ? 0 : 500,
-                a11y: {
-                    enabled: true,
-                    prevSlideMessage: 'Fotografía anterior',
-                    nextSlideMessage: 'Siguiente fotografía',
-                },
-                navigation: {
-                    nextEl: nextBtn,
-                    prevEl: prevBtn,
-                },
-                autoplay: prefersReducedMotion ? false : {
-                    delay: 5500,
-                    disableOnInteraction: false,
-                    pauseOnMouseEnter: true,
-                },
-                on: {
-                    slideChange: function() {
-                        syncUI(this.realIndex);
-                    },
-                },
-            });
-
-            thumbButtons.forEach((btn, idx) => {
-                btn.addEventListener('click', () => {
-                    mainSwiper.slideToLoop(idx);
-                });
-            });
-
-            if (toggleBtn) {
-                let isPaused = prefersReducedMotion;
-                const icon = toggleBtn.querySelector('.material-symbols-outlined');
-
-                function updatePlayState() {
-                    toggleBtn.setAttribute('aria-pressed', String(isPaused));
-                    toggleBtn.setAttribute('aria-label', isPaused ? 'Reanudar presentación' : 'Pausar presentación');
-                    if (icon) icon.textContent = isPaused ? 'play_arrow' : 'pause';
+                function getActiveImg() {
+                    const activeSlide = mainEl.querySelector('.swiper-slide-active img') || slides[0].querySelector('img');
+                    return activeSlide;
                 }
 
-                updatePlayState();
+                if (zoomBtn) {
+                    zoomBtn.addEventListener('click', () => {
+                        const img = getActiveImg();
+                        if (img) abrirLightbox(img.src, img.alt);
+                    });
+                }
 
-                toggleBtn.addEventListener('click', () => {
-                    if (!mainSwiper.autoplay) return;
-                    if (isPaused) {
-                        mainSwiper.autoplay.start();
-                        isPaused = false;
-                    } else {
-                        mainSwiper.autoplay.stop();
-                        isPaused = true;
+                if (slides.length <= 1 || typeof Swiper === 'undefined') return;
+
+                let thumbsSwiper = null;
+                const thumbButtons = thumbsEl ? thumbsEl.querySelectorAll('.cc-thumb-btn') : [];
+
+                if (thumbsEl) {
+                    thumbsSwiper = new Swiper(thumbsEl, {
+                        spaceBetween: 10,
+                        slidesPerView: 3,
+                        watchSlidesProgress: true,
+                        breakpoints: {
+                            640: {
+                                slidesPerView: 4
+                            },
+                            1024: {
+                                slidesPerView: Math.min(5, slides.length)
+                            },
+                        },
+                    });
+                }
+
+                function syncUI(realIdx) {
+                    if (counterEl) {
+                        counterEl.textContent = pad2(realIdx + 1) + ' / ' + pad2(slides.length);
                     }
-                    updatePlayState();
+                    const targetImg = slides[realIdx] ? slides[realIdx].querySelector('img') : null;
+                    if (captionEl && targetImg) {
+                        captionEl.textContent = targetImg.alt || '';
+                    }
+                    thumbButtons.forEach((btn, idx) => {
+                        const isActive = idx === realIdx;
+                        btn.classList.toggle('border-seu', isActive);
+                        btn.classList.toggle('opacity-100', isActive);
+                        btn.classList.toggle('border-transparent', !isActive);
+                        btn.classList.toggle('opacity-65', !isActive);
+                    });
+                }
+
+                const mainSwiper = new Swiper(mainEl, {
+                    loop: true,
+                    grabCursor: true,
+                    speed: prefersReducedMotion ? 0 : 500,
+                    a11y: {
+                        enabled: true,
+                        prevSlideMessage: 'Fotografía anterior',
+                        nextSlideMessage: 'Siguiente fotografía',
+                    },
+                    navigation: {
+                        nextEl: nextBtn,
+                        prevEl: prevBtn,
+                    },
+                    autoplay: prefersReducedMotion ? false : {
+                        delay: 5500,
+                        disableOnInteraction: false,
+                        pauseOnMouseEnter: true,
+                    },
+                    on: {
+                        slideChange: function() {
+                            syncUI(this.realIndex);
+                        },
+                    },
                 });
-            }
+
+                thumbButtons.forEach((btn, idx) => {
+                    btn.addEventListener('click', () => {
+                        mainSwiper.slideToLoop(idx);
+                    });
+                });
+
+                if (toggleBtn) {
+                    let isPaused = prefersReducedMotion;
+                    const icon = toggleBtn.querySelector('.material-symbols-outlined');
+
+                    function updatePlayState() {
+                        toggleBtn.setAttribute('aria-pressed', String(isPaused));
+                        toggleBtn.setAttribute('aria-label', isPaused ? 'Reanudar presentación' : 'Pausar presentación');
+                        if (icon) icon.textContent = isPaused ? 'play_arrow' : 'pause';
+                    }
+
+                    updatePlayState();
+
+                    toggleBtn.addEventListener('click', () => {
+                        if (!mainSwiper.autoplay) return;
+                        if (isPaused) {
+                            mainSwiper.autoplay.start();
+                            isPaused = false;
+                        } else {
+                            mainSwiper.autoplay.stop();
+                            isPaused = true;
+                        }
+                        updatePlayState();
+                    });
+                }
+            });
         });
-    });
-</script>
+    </script>
 <?php endif; ?>
 
 <?php get_footer(); ?>

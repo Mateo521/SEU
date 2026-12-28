@@ -70,12 +70,7 @@
 
   <div class="dark-surface border-t-[3px] border-seu bg-ink text-neutral-200">
     <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-2 text-xs sm:px-6 lg:px-8">
-      <div class="flex items-center gap-2.5">
-        <span class="inline-block h-1.5 w-1.5 rounded-full bg-seu" aria-hidden="true"></span>
-        <span class="font-bold tracking-wide text-white">Universidad Nacional de San Luis</span>
-        <span class="hidden text-neutral-500 sm:inline" aria-hidden="true">/</span>
-        <span class="hidden text-neutral-300 sm:inline">Secretaría de Extensión Universitaria</span>
-      </div>
+      
       <div class="flex items-center gap-4">
         <a href="<?php echo esc_url(home_url('/?s=')); ?>" class="inline-flex items-center gap-1 transition-colors hover:text-white">
           <span class="material-symbols-outlined text-[15px]" aria-hidden="true">search</span>

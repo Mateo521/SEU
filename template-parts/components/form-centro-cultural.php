@@ -36,7 +36,7 @@ $requerimientos = array(
     
     <fieldset class="grid grid-cols-1 gap-8 border-t-2 border-ink pt-8 lg:grid-cols-12">
         <div class="lg:col-span-4">
-            <span class="text-xs font-bold uppercase tracking-[0.16em] text-seu">Paso 01</span>
+            
             <legend class="mt-1 font-sans text-2xl font-bold tracking-tight text-ink">
                 Datos del solicitante
             </legend>
@@ -84,7 +84,7 @@ $requerimientos = array(
     
     <fieldset class="grid grid-cols-1 gap-8 border-t border-neutral-300 pt-8 lg:grid-cols-12">
         <div class="lg:col-span-4">
-            <span class="text-xs font-bold uppercase tracking-[0.16em] text-seu">Paso 02</span>
+           
             <legend class="mt-1 font-sans text-2xl font-bold tracking-tight text-ink">
                 Detalles de la actividad
             </legend>
@@ -138,7 +138,7 @@ $requerimientos = array(
     
     <fieldset class="grid grid-cols-1 gap-8 border-t border-neutral-300 pt-8 lg:grid-cols-12">
         <div class="lg:col-span-4">
-            <span class="text-xs font-bold uppercase tracking-[0.16em] text-seu">Paso 03</span>
+           
             <legend class="mt-1 font-sans text-2xl font-bold tracking-tight text-ink">
                 Requerimientos técnicos
             </legend>
@@ -172,7 +172,7 @@ $requerimientos = array(
         </div>
 
         <div class="space-y-6 lg:col-span-8">
-            <div class="rounded-sm border border-neutral-200 border-l-4 border-l-seu bg-paper p-6 text-sm text-[#404045]">
+            <div class="rounded-sm border border-neutral-200  bg-paper p-6 text-sm text-[#404045]">
                 <ul class="list-disc space-y-2.5 pl-5 leading-relaxed">
                     <li>La <strong class="text-ink">confirmación</strong> de la reserva se comunica por correo electrónico dentro de las 75 horas hábiles.</li>
                     <li>El <strong class="text-ink">arancel</strong> de sala se actualiza 30 días antes de la fecha solicitada. Solicitar instructivo de pago a <a href="mailto:seu.unsl@gmail.com" class="font-bold text-seu hover:underline">seu.unsl@gmail.com</a>.</li>
