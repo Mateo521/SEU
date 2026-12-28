@@ -211,7 +211,7 @@ get_header();
                 <aside class="space-y-8 lg:sticky lg:top-28 lg:col-span-4">
 
 
-                    <div class="dark-surface overflow-hidden rounded-sm border-t-4 border-seu bg-ink p-6 text-white sm:p-7">
+                    <div class="dark-surface overflow-hidden rounded-sm  bg-ink p-6 text-white sm:p-7">
                         <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-neutral-400">
                             Ficha editorial
                         </p>
