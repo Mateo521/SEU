@@ -9,7 +9,13 @@ add_action('after_setup_theme', 'seu_unsl_theme_setup');
 
 function seu_unsl_enqueue_styles()
 {
-    wp_enqueue_style('seu-unsl-style', get_stylesheet_uri(), array(), wp_get_theme()->get('Version'));
+    wp_enqueue_style(
+        'seu-pt-sans',
+        'https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap',
+        array(),
+        null
+    );
+    wp_enqueue_style('seu-unsl-style', get_stylesheet_uri(), array('seu-pt-sans'), wp_get_theme()->get('Version'));
 }
 add_action('wp_enqueue_scripts', 'seu_unsl_enqueue_styles');
 
@@ -490,8 +496,8 @@ function seu_breadcrumbs()
 
     if (is_front_page() || is_home()) return;
 
-    echo '<nav aria-label="Migas de pan" class="bg-paper border-b border-neutral-200 py-3">';
-    echo '<ol class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-wrap items-center gap-2 text-sm text-neutral-500">';
+    echo '<nav aria-label="Migas de pan" class="bg-paper border-b border-neutral-200 py-3 overflow-x-auto">';
+    echo '<ol class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-nowrap items-center gap-2 text-sm text-neutral-500 whitespace-nowrap">';
 
 
     echo '<li><a href="' . home_url() . '" class="hover:text-seu transition">Inicio</a></li>';
@@ -599,3 +605,27 @@ function seu_procesar_formulario_contacto() {
 
 add_action('admin_post_nopriv_seu_enviar_contacto', 'seu_procesar_formulario_contacto');
 add_action('admin_post_seu_enviar_contacto', 'seu_procesar_formulario_contacto');
+
+/**
+ * Mejorar la búsqueda principal del sitio: incluir todos los tipos públicos de SEU
+ * y permitir filtrado limpio mediante el parámetro ?tipo=...
+ */
+function seu_filtrar_busqueda_principal($query)
+{
+    if (is_admin() || !$query->is_main_query() || !$query->is_search()) {
+        return;
+    }
+
+    $tipos_permitidos = array('post', 'capacitacion', 'diplomatura', 'proyecto', 'evento_agenda', 'page');
+    $tipo_solicitado  = isset($_GET['tipo']) ? sanitize_key(wp_unslash($_GET['tipo'])) : 'all';
+
+    if ($tipo_solicitado !== 'all' && in_array($tipo_solicitado, $tipos_permitidos, true)) {
+        $query->set('post_type', array($tipo_solicitado));
+    } else {
+        $query->set('post_type', $tipos_permitidos);
+    }
+
+    $query->set('post_status', 'publish');
+    $query->set('posts_per_page', 12);
+}
+add_action('pre_get_posts', 'seu_filtrar_busqueda_principal');

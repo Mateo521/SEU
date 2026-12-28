@@ -29,9 +29,9 @@
             <a href="<?php echo esc_url(home_url('/proyectos/peii')); ?>" class="group flex min-h-[8rem] flex-col justify-between bg-white p-7 transition-colors duration-300 hover:bg-seu hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-seu sm:p-8">
                 <div class="flex items-start justify-between">
 
-                    <span class="material-symbols-outlined text-[18px] text-neutral-400 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]" aria-hidden="true">
+                    <!--span class="material-symbols-outlined text-[18px] text-neutral-400 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]" aria-hidden="true">
                         north_east
-                    </span>
+                    </span-->
                 </div>
 
                 <div class="mt-12">
@@ -48,9 +48,9 @@
             <a href="<?php echo esc_url(home_url('/proyectos/peis')); ?>" class="group flex min-h-[8rem] flex-col justify-between bg-white p-7 transition-colors duration-300 hover:bg-seu hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-seu sm:p-8">
                 <div class="flex items-start justify-between">
 
-                    <span class="material-symbols-outlined text-[18px] text-neutral-400 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]" aria-hidden="true">
+                    <!--span class="material-symbols-outlined text-[18px] text-neutral-400 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]" aria-hidden="true">
                         north_east
-                    </span>
+                    </span-->
                 </div>
 
                 <div class="mt-12">
@@ -67,9 +67,9 @@
             <a href="<?php echo esc_url(home_url('/proyectos/ped')); ?>" class="group flex min-h-[8rem] flex-col justify-between bg-white p-7 transition-colors duration-300 hover:bg-seu hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-seu sm:p-8">
                 <div class="flex items-start justify-between">
 
-                    <span class="material-symbols-outlined text-[18px] text-neutral-400 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]" aria-hidden="true">
+                    <!--span class="material-symbols-outlined text-[18px] text-neutral-400 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]" aria-hidden="true">
                         north_east
-                    </span>
+                    </span-->
                 </div>
 
                 <div class="mt-12">

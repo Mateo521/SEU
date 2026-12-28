@@ -1,218 +1,118 @@
 <?php
-
 /**
- * Componente: Accesos frecuentes 
+ * Componente: Atención Institucional + Red de Organismos Vinculados
+ * Banda compacta de consultas y servicios + galería limpia de instituciones asociadas (sin grillas repetidas).
  */
+
+$sitios_relacionados = array(
+    array(
+        'nombre' => 'Ministerio de Cultura',
+        'logo'   => 'Ministerio_de_Cultura.jpg',
+        'url'    => 'https://www.argentina.gob.ar/cultura',
+    ),
+    array(
+        'nombre' => 'Políticas Universitarias (SPU)',
+        'logo'   => 'SPU.jpg',
+        'url'    => 'https://www.argentina.gob.ar/educacion/universidades',
+    ),
+    array(
+        'nombre' => 'REXUNI',
+        'logo'   => 'REXUNI.png',
+        'url'    => 'https://rexuni.cin.edu.ar/',
+    ),
+    array(
+        'nombre' => 'Museo Bellas Artes',
+        'logo'   => 'Museo_Bellas_Artes.jpg',
+        'url'    => 'https://www.bellasartes.gob.ar/',
+    ),
+    array(
+        'nombre' => 'INAMU',
+        'logo'   => 'INAMU.png',
+        'url'    => 'https://inamu.musica.ar/',
+    ),
+    array(
+        'nombre' => 'Instituto Nacional del Teatro',
+        'logo'   => 'INT.jpg',
+        'url'    => 'https://inteatro.ar/',
+    ),
+    array(
+        'nombre' => 'AUGM',
+        'logo'   => 'AUGM.png',
+        'url'    => 'https://grupomontevideo.org/',
+    ),
+    array(
+        'nombre' => 'Fondo Nacional de las Artes',
+        'logo'   => 'Fondo_Nacional_de_Bellas_Artes.jpg',
+        'url'    => 'https://www.argentina.gob.ar/cultura/fna',
+    ),
+);
 ?>
 
-<section id="accesos-frecuentes" class="border-t border-neutral-200 bg-white py-6 text-ink">
+<section id="atencion-red" aria-labelledby="red-heading" class="border-t border-neutral-200 bg-white py-16 text-ink sm:py-20">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
-
-
-        <div class="mb-10 border-b border-neutral-300 pb-6">
-
-            <h2 class="mt-2 font-sans text-3xl font-light tracking-tight text-ink sm:text-4xl lg:text-5xl">
-                Accesos directos
-            </h2>
-        </div>
-
-
-
-        <div class="mb-12 grid grid-cols-2 gap-px border border-neutral-200 bg-neutral-200 sm:grid-cols-3 lg:grid-cols-6">
-
-            <a href="<?php echo home_url('/becas-y-pasantias'); ?>" class="group flex min-h-[11rem] flex-col justify-between bg-white p-6 transition-colors duration-300 hover:bg-seu hover:text-white">
-                <div class="flex items-start justify-between">
-                    <!--span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">school</span-->
-                    <span class="material-symbols-outlined text-[18px] text-[#39436f] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
-                </div>
-                <span class="mt-8 text-base font-normal tracking-tight">Becas</span>
-            </a>
-
-            <a href="<?php echo home_url('/centro-cultural'); ?>" class="group flex min-h-[11rem] flex-col justify-between bg-white p-6 transition-colors duration-300 hover:bg-seu hover:text-white">
-                <div class="flex items-start justify-between">
-                    <!--span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">museum</span-->
-                    <span class="material-symbols-outlined text-[18px] text-[#39436f] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
-                </div>
-                <span class="mt-8 text-base font-normal tracking-tight">Centro Cultural</span>
-            </a>
-
-            <a href="<?php echo home_url('/convocatorias'); ?>" class="group flex min-h-[11rem] flex-col justify-between bg-white p-6 transition-colors duration-300 hover:bg-seu hover:text-white">
-                <div class="flex items-start justify-between">
-                    <!--span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">campaign</span-->
-                    <span class="material-symbols-outlined text-[18px] text-[#39436f] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
-                </div>
-                <span class="mt-8 text-base font-normal tracking-tight">Convocatorias</span>
-            </a>
-
-            <a href="<?php echo home_url('/premios'); ?>" class="group flex min-h-[11rem] flex-col justify-between bg-white p-6 transition-colors duration-300 hover:bg-seu hover:text-white">
-                <div class="flex items-start justify-between">
-                    <!--span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">workspace_premium</span-->
-                    <span class="material-symbols-outlined text-[18px] text-[#39436f] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
-                </div>
-                <span class="mt-8 text-base font-normal tracking-tight">Premios</span>
-            </a>
-
-            <a href="#" class="group flex min-h-[11rem] flex-col justify-between bg-white p-6 transition-colors duration-300 hover:bg-seu hover:text-white">
-                <div class="flex items-start justify-between">
-                    <!--span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">groups</span-->
-                    <span class="material-symbols-outlined text-[18px] text-[#39436f] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
-                </div>
-                <span class="mt-8 text-base font-normal tracking-tight">Culturas Comunitarias</span>
-            </a>
-
-            <a href="#contacto" class="group flex min-h-[11rem] flex-col justify-between bg-white p-6 transition-colors duration-300 hover:bg-seu hover:text-white">
-                <div class="flex items-start justify-between">
-                    <!--span class="material-symbols-outlined text-[30px] text-[#39436f] transition-colors group-hover:text-white [font-variation-settings:'wght'_200]">mail</span-->
-                    <span class="material-symbols-outlined text-[18px] text-[#39436f] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
-                </div>
-                <span class="mt-8 text-base font-normal tracking-tight">Contáctanos</span>
-            </a>
-
-        </div>
-
-
-        <div class="grid grid-cols-1 border border-neutral-200 lg:grid-cols-12">
-
-
-            <div class="flex flex-col justify-between bg-seu p-8 text-white sm:p-10 lg:col-span-5">
-                <div>
-                    <div class="mb-6 flex items-center justify-between border-b border-white/15 pb-5">
-                        <div>
-                            <h3 class="mt-1 font-sans text-2xl font-light tracking-tight text-white">
-                                Programas y proyectos
-                            </h3>
-                        </div>
-                        <!--span class="material-symbols-outlined text-[28px] text-white/40 [font-variation-settings:'wght'_200]" aria-hidden="true">asterisk</span-->
-                    </div>
-
-                    <ul class="divide-y divide-white/10">
-                        <li>
-                            <a href="#" class="group flex items-center justify-between gap-4 py-3.5 text-sm text-neutral-300 transition hover:text-white">
-                                <span class="font-normal">Proyectos de Extensión de Interés Institucional</span>
-                                <span class="material-symbols-outlined shrink-0 text-[18px] text-neutral-500 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#" class="group flex items-center justify-between gap-4 py-3.5 text-sm text-neutral-300 transition hover:text-white">
-                                <span class="font-normal">Proyectos de Extensión de Interés Social</span>
-                                <span class="material-symbols-outlined shrink-0 text-[18px] text-neutral-500 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#" class="group flex items-center justify-between gap-4 py-3.5 text-sm text-neutral-300 transition hover:text-white">
-                                <span class="font-normal">Proyectos de Extensión y Docencia</span>
-                                <span class="material-symbols-outlined shrink-0 text-[18px] text-neutral-500 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#" class="group flex items-center justify-between gap-4 py-3.5 text-sm text-neutral-300 transition hover:text-white">
-                                <span class="font-normal">Representación de proyectos PED</span>
-                                <span class="material-symbols-outlined shrink-0 text-[18px] text-neutral-500 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#" class="group flex items-center justify-between gap-4 py-3.5 text-sm text-neutral-300 transition hover:text-white">
-                                <span class="font-normal">Sitios y redes de proyectos</span>
-                                <span class="material-symbols-outlined shrink-0 text-[18px] text-neutral-500 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#" class="group flex items-center justify-between gap-4 py-3.5 text-sm text-neutral-300 transition hover:text-white">
-                                <span class="font-normal">Proyectos Anteriores (Archivo)</span>
-                                <span class="material-symbols-outlined shrink-0 text-[18px] text-neutral-500 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white [font-variation-settings:'wght'_300]">north_east</span>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="mt-8 border-t border-white/15 pt-6">
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-3 text-sm font-medium text-white transition hover:text-[#C9E7FF]">
-                        <span class="border-b border-white/60 pb-0.5 group-hover:border-[#C9E7FF]">Puerta de entrada DOSPU</span>
-                        <span class="flex size-8 items-center justify-center rounded-full bg-white text-neutral-950 transition group-hover:bg-[#C9E7FF]">
-                            <span class="material-symbols-outlined text-[16px]">north_east</span>
-                        </span>
-                    </a>
-                </div>
+    
+        <div class="flex flex-col justify-between gap-6 rounded-sm border border-neutral-200   bg-paper p-6 sm:p-8 lg:flex-row lg:items-center">
+            <div class="max-w-xl">
+                
+                <h2 class="mt-1.5 font-sans text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+                    ¿Necesitás hacer una consulta o trámite en la SEU?
+                </h2>
+                <p class="mt-2 text-sm leading-relaxed text-[#404045]">
+                    2° Piso del Edificio Rectorado (Ala A) · Internos 5123 y 5321 · <a href="mailto:seu.unsl@gmail.com" class="font-bold text-seu hover:underline">seu.unsl@gmail.com</a>
+                </p>
             </div>
 
-            <div class="flex flex-col bg-white p-8 sm:p-10 lg:col-span-7">
-                <div class="mb-6 border-b border-neutral-200 pb-5">
-                    <h3 class="mt-1 font-sans text-2xl font-light tracking-tight text-ink">
-                        Sitios relacionados
-                    </h3>
-                </div>
+            <div class="flex flex-wrap items-center gap-3">
+                <a
+                    href="<?php echo esc_url(home_url('/contacto')); ?>"
+                    class="group inline-flex items-center gap-2 rounded-sm bg-seu px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-seu-dark">
+                    <span>Contacto</span>
+                    <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-0.5" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a
+                    href="https://dospu.unsl.edu.ar/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1.5 rounded-sm border border-ink bg-white px-5 py-3 text-sm font-bold text-ink transition-colors hover:bg-ink hover:text-white">
+                    <span>Puerta DOSPU</span>
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+                </a>
+            </div>
+        </div>
 
-                <div class="grid flex-1 grid-cols-1 gap-px border border-neutral-200 bg-neutral-200 sm:grid-cols-2">
-
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-3 bg-white p-4 transition-colors hover:bg-neutral-50">
-                        <div class="flex items-center gap-3.5 min-w-0">
-                            <img src="<?php echo get_template_directory_uri(); ?>/images/logos/Ministerio_de_Cultura.jpg" alt="Logo Ministerio de Cultura Argentina" class="h-10 w-auto shrink-0">
-                            <span class="text-sm font-medium leading-snug text-ink">Ministerio de Cultura Argentina</span>
-                        </div>
-                        <span class="material-symbols-outlined shrink-0 text-[16px] text-neutral-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-seu">north_east</span>
-                    </a>
-
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-3 bg-white p-4 transition-colors hover:bg-neutral-50">
-                        <div class="flex items-center gap-3.5 min-w-0">
-                            <img src="<?php echo get_template_directory_uri(); ?>/images/logos/SPU.jpg" alt="Logo Secretaría de Políticas Universitarias" class="h-10 w-auto shrink-0">
-                            <span class="text-sm font-medium leading-snug text-ink">Secretaría de Políticas Universitarias</span>
-                        </div>
-                        <span class="material-symbols-outlined shrink-0 text-[16px] text-neutral-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-seu">north_east</span>
-                    </a>
-
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-3 bg-white p-4 transition-colors hover:bg-neutral-50">
-                        <div class="flex items-center gap-3.5 min-w-0">
-                            <img src="<?php echo get_template_directory_uri(); ?>/images/logos/REXUNI.png" alt="Logo Red Nacional de Extensión (REXUNI)" class="h-10 w-auto shrink-0">
-                            <span class="text-sm font-medium leading-snug text-ink">Red Nacional de Extensión (REXUNI)</span>
-                        </div>
-                        <span class="material-symbols-outlined shrink-0 text-[16px] text-neutral-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-seu">north_east</span>
-                    </a>
-
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-3 bg-white p-4 transition-colors hover:bg-neutral-50">
-                        <div class="flex items-center gap-3.5 min-w-0">
-                            <img src="<?php echo get_template_directory_uri(); ?>/images/logos/Museo_Bellas_Artes.jpg" alt="Logo Museo Bellas Artes" class="h-10 w-auto shrink-0">
-                            <span class="text-sm font-medium leading-snug text-ink">Museo Bellas Artes</span>
-                        </div>
-                        <span class="material-symbols-outlined shrink-0 text-[16px] text-neutral-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-seu">north_east</span>
-                    </a>
-
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-3 bg-white p-4 transition-colors hover:bg-neutral-50">
-                        <div class="flex items-center gap-3.5 min-w-0">
-                            <img src="<?php echo get_template_directory_uri(); ?>/images/logos/INAMU.png" alt="Logo INAMU" class="h-10 w-auto shrink-0">
-                            <span class="text-sm font-medium leading-snug text-ink">Instituto Nacional de la Música</span>
-                        </div>
-                        <span class="material-symbols-outlined shrink-0 text-[16px] text-neutral-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-seu">north_east</span>
-                    </a>
-
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-3 bg-white p-4 transition-colors hover:bg-neutral-50">
-                        <div class="flex items-center gap-3.5 min-w-0">
-                            <img src="<?php echo get_template_directory_uri(); ?>/images/logos/INT.jpg" alt="Instituto Nacional de Teatro" class="h-10 w-auto shrink-0">
-                            <span class="text-sm font-medium leading-snug text-ink">Instituto Nacional de Teatro</span>
-                        </div>
-                        <span class="material-symbols-outlined shrink-0 text-[16px] text-neutral-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-seu">north_east</span>
-                    </a>
-
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-3 bg-white p-4 transition-colors hover:bg-neutral-50">
-                        <div class="flex items-center gap-3.5 min-w-0">
-                            <img src="<?php echo get_template_directory_uri(); ?>/images/logos/AUGM.png" alt="Logo AUGM" class="h-10 w-auto shrink-0">
-                            <span class="text-sm font-medium leading-snug text-ink">AUGM</span>
-                        </div>
-                        <span class="material-symbols-outlined shrink-0 text-[16px] text-neutral-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-seu">north_east</span>
-                    </a>
-
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-3 bg-white p-4 transition-colors hover:bg-neutral-50">
-                        <div class="flex items-center gap-3.5 min-w-0">
-                            <img src="<?php echo get_template_directory_uri(); ?>/images/logos/Fondo_Nacional_de_Bellas_Artes.jpg" alt="Logo Fondo Nacional de las Artes" class="h-10 w-auto shrink-0">
-
-                            <span class="text-sm font-medium leading-snug text-ink">Fondo Nacional de las Artes</span>
-                        </div>
-                        <span class="material-symbols-outlined shrink-0 text-[16px] text-neutral-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-seu">north_east</span>
-                    </a>
-
-                </div>
+        <!-- Galería aireada de organismos y redes vinculadas -->
+        <div class="mt-14">
+            <div class="mb-6 flex flex-col justify-between gap-2 border-b border-neutral-200 pb-4 sm:flex-row sm:items-end">
+                <h2 id="red-heading" class="font-sans text-xl font-bold tracking-tight text-ink sm:text-2xl">
+                    Redes y organismos vinculados
+                </h2>
+                
             </div>
 
+            <ul class="grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-4 lg:grid-cols-8">
+                <?php foreach ($sitios_relacionados as $sitio) : ?>
+                    <li>
+                        <a
+                            href="<?php echo esc_url($sitio['url']); ?>"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group flex flex-col items-center text-center focus-visible:rounded-sm">
+                            <div class="flex h-16 w-full items-center justify-center rounded-sm border border-neutral-200 bg-white p-2.5 transition-colors group-hover:border-seu">
+                                <img
+                                    src="<?php echo esc_url(get_template_directory_uri() . '/images/logos/' . $sitio['logo']); ?>"
+                                    alt="Logo <?php echo esc_attr($sitio['nombre']); ?>"
+                                    loading="lazy"
+                                    class="max-h-full max-w-full object-contain opacity-90 transition-opacity group-hover:opacity-100">
+                            </div>
+                            <span class="mt-2.5 text-xs font-bold leading-snug text-[#404045] transition-colors group-hover:text-seu">
+                                <?php echo esc_html($sitio['nombre']); ?>
+                            </span>
+                        </a>
+                    </li>
+                <?php endforeach; ?>
+            </ul>
         </div>
+
     </div>
 </section>

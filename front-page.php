@@ -1,7 +1,10 @@
 <?php
-
 /**
- * Plantilla de la página de inicio
+ * Plantilla de la página de inicio — SEU UNSL
+ * Arquitectura editorial completamente rediseñada desde cero:
+ * Blanco (Hero) → Blanco (Noticias) → Papel (Extensión y Formación) →
+ * Blanco (Agendas + Banner Centro Cultural) → Tinta oscura (Institucional y CAEX) →
+ * Blanco (Atención y Red de Organismos) → Pie institucional.
  */
 get_header();
 ?>
@@ -12,17 +15,13 @@ get_header();
 
     <?php get_template_part('template-parts/home/noticias'); ?>
 
-    <?php get_template_part('template-parts/home/institucional'); ?>
-
     <?php get_template_part('template-parts/home/accesos-prioritarios'); ?>
-
-    <?php get_template_part('template-parts/home/accesos-frecuentes'); ?>
 
     <?php get_template_part('template-parts/home/agendas'); ?>
 
-    <?php get_template_part('template-parts/home/accesos'); ?>
+    <?php get_template_part('template-parts/home/institucional'); ?>
 
-    <?php get_template_part('template-parts/home/politicas'); ?>
+    <?php get_template_part('template-parts/home/accesos'); ?>
 
 </main>
 
